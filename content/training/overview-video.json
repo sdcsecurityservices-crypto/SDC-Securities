@@ -1,0 +1,137 @@
+{
+  "title": "SDC Security induction overview",
+  "status": "draft-review-required",
+  "note": "Every point here is taken from the four course files in this folder. Narration spells out letters (S D C) so the voice reads them; captions join them back.",
+  "scenes": [
+    {
+      "style": "dark",
+      "kicker": "SDC Security · Induction training",
+      "heading": "Ready for your first shift",
+      "lead": "Four short courses. This video shows what you will learn.",
+      "say": "Welcome to S D C Security. Before your first shift, you complete four induction courses. This short video shows what you will learn in each one."
+    },
+    {
+      "kicker": "Your four courses",
+      "heading": "What you will learn",
+      "points": [
+        "Karnataka guard basics: role, law and limits",
+        "Access control, patrolling and report writing",
+        "Fire, medical and emergency response",
+        "Women and child safety, and calming people down"
+      ],
+      "say": "Your four courses: Karnataka guard basics. Access control, patrolling and reports. Fire, medical and emergencies. And women and child safety."
+    },
+    {
+      "kicker": "Course 1 · Karnataka guard basics",
+      "heading": "Your role and your limits",
+      "points": [
+        "You are not police. You have no police powers",
+        "Never wear police or army style uniform or badges",
+        "You have no power to search. Check bags only if the person agrees",
+        "Keep work information secret, even after you leave"
+      ],
+      "photo": "lecture.jpg",
+      "say": "Know your role. You protect people and property for a client, but you are not police. Never wear police or army style uniform. You have no power to search: check a bag only if the person agrees. Keep work information secret."
+    },
+    {
+      "kicker": "Course 1 · Karnataka guard basics",
+      "heading": "Holding a person, and using force",
+      "points": [
+        "Hold someone only for a serious crime done in front of you",
+        "Hand them to police quickly, never later than six hours",
+        "Use only the force truly needed",
+        "When the danger stops, you stop"
+      ],
+      "say": "Hold a person only for a serious crime done in front of you, and hand them to police within six hours. When in doubt, call the police. Use only the force truly needed. When the danger stops, you stop."
+    },
+    {
+      "kicker": "Course 2 · Access control",
+      "heading": "Running the gate",
+      "points": [
+        "Read post orders and sign the occurrence book",
+        "Check ID: look at the photo, then the face",
+        "Give a visitor pass only after the host confirms",
+        "Never let unchecked items out"
+      ],
+      "photo": "classroom.jpg",
+      "say": "At the gate, read the post orders and sign the occurrence book. Check every I D: the photo, then the face. Give a visitor pass only after the host confirms. Never let unchecked items out."
+    },
+    {
+      "kicker": "Course 2 · Patrolling and reports",
+      "heading": "Patrol, then write the facts",
+      "points": [
+        "Vary your timing and record every round",
+        "Unattended bag: do not touch it, keep people away",
+        "Write who, what, when, where and how",
+        "Facts, not opinions: what you saw, heard and did"
+      ],
+      "say": "On patrol, vary your timing and record every round. Unattended bag? Do not touch it. Keep people away and report. Then write who, what, when, where and how. Facts, not opinions."
+    },
+    {
+      "kicker": "Course 3 · Fire and emergencies",
+      "heading": "See fire? Raise the alarm",
+      "points": [
+        "Press the fire alarm and warn people",
+        "Dial 112 for police, fire or ambulance",
+        "Fight a fire only if it is small and you have a clear exit",
+        "Leave by the stairs. Never use the lift"
+      ],
+      "photo": "fire-drill.jpg",
+      "say": "See fire? Raise the alarm and warn people. Dial one one two for police, fire or ambulance. Fight a fire only if it is small and your exit is clear. Use the stairs, never the lift."
+    },
+    {
+      "kicker": "Course 3 · Fire extinguishers",
+      "heading": "Use an extinguisher: PASS",
+      "points": [
+        "Pull the safety pin",
+        "Aim the nozzle at the base of the fire",
+        "Squeeze the handle",
+        "Sweep from side to side"
+      ],
+      "photo": "extinguisher-demo.jpg",
+      "caption": "To use an extinguisher, remember PASS. Pull the pin. Aim at the base of the fire. Squeeze the handle. Sweep from side to side. Never use water on a live electrical fire.",
+      "say": "To use an extinguisher, remember the word, pass. Pull the pin. Aim at the base of the fire. Squeeze the handle. Sweep from side to side. Never use water on a live electrical fire."
+    },
+    {
+      "kicker": "Course 3 · Life support",
+      "heading": "Collapsed and not breathing? Push",
+      "points": [
+        "Call 112 or 108. Put the phone on speaker",
+        "Heel of hand on the centre of the chest",
+        "Push 5 to 6 cm deep, about twice a second",
+        "Keep going until ambulance staff take over"
+      ],
+      "say": "Adult collapsed and not breathing normally? Call one one two or one oh eight, on speaker. Heel of your hand on the centre of the chest. Push five to six centimetres deep, about twice a second, until the ambulance takes over."
+    },
+    {
+      "kicker": "Course 4 · Women and child safety",
+      "heading": "Respect, and act at once",
+      "points": [
+        "Respect every person, every time",
+        "Help numbers: 112 emergency, 181 women, 1098 children",
+        "A child tells you of abuse: believe them, stay calm",
+        "Report at once. Never promise secrecy"
+      ],
+      "photo": "group.jpg",
+      "say": "Respect every person, every time. Help numbers: one one two for emergencies, one eight one for women, one oh nine eight for children. If a child tells you about abuse, believe them, and report at once. Never promise secrecy."
+    },
+    {
+      "kicker": "Course 4 · Calming people down",
+      "heading": "Calm, not force",
+      "points": [
+        "Keep your voice calm. Stand at a safe distance",
+        "Listen, then offer a simple next step",
+        "Never use force to win an argument",
+        "Keep emergency exits open, always"
+      ],
+      "say": "When someone is angry, keep your voice calm and stand at a safe distance. Listen, then offer a simple next step. Never use force to win an argument. And always keep emergency exits open."
+    },
+    {
+      "style": "dark",
+      "kicker": "Next step",
+      "heading": "Open Course materials in SDC Command",
+      "lead": "Read the slides, do the quick checks, then pass the test and the practical tasks to earn your certificate.",
+      "say": "Now open the Training academy in S D C Command and choose Course materials. Read the slides, do the quick checks, then pass the test and practical tasks to earn your certificate. Stay alert, stay polite, report the facts."
+    }
+  ]
+}

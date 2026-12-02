@@ -1,0 +1,968 @@
+{
+  "code": "fire-medical",
+  "title": "Fire, medical and emergency response",
+  "hours": 13,
+  "pass_mark": 80,
+  "validity_months": 12,
+  "status": "draft-review-required",
+  "summary": "Raise the alarm early, move people out safely and give first help until responders arrive.",
+  "lessons": [
+    {
+      "title": "Who to call",
+      "objective": "By the end you can call the right number and give clear facts fast.",
+      "slides": [
+        {
+          "heading": "112: one number for every emergency",
+          "points": [
+            "Dial 112 for police, fire or ambulance.",
+            "112 works in every state, including Karnataka.",
+            "Call early, even if the fire looks small.",
+            "Then tell the site control room: [Site control room number]."
+          ],
+          "say": "112 is India's single emergency number for all kinds of emergencies. It connects you to police, fire and health services. Fire services say: call them early, whatever the size of the fire. After 112, always tell our site control room.",
+          "sources": [
+            "S1",
+            "S2",
+            "S12",
+            "S13"
+          ]
+        },
+        {
+          "heading": "Other numbers to know",
+          "points": [
+            "Fire service in Karnataka: 101 or 112.",
+            "Ambulance in Karnataka: 108 (Arogya Kavacha).",
+            "Woman in danger: 181 Women Helpline, 24 hours.",
+            "Child in danger or lost: 1098 Child Helpline.",
+            "Not sure which number? Dial 112."
+          ],
+          "say": "Karnataka Fire and Emergency Services lists 101 and 112 as its emergency numbers. The 108 ambulance, 181 and 1098 lines in Karnataka are now run from one centre together with 112. Save these numbers in your phone today.",
+          "sources": [
+            "S2",
+            "S3",
+            "S4",
+            "S5"
+          ]
+        },
+        {
+          "heading": "What to say on the call",
+          "points": [
+            "Say the full address and a nearby landmark.",
+            "Say what happened: fire, injury, collapse or other.",
+            "Say how many people are hurt or trapped.",
+            "Give your phone number. They may call back.",
+            "Giving CPR? Put the phone on speaker."
+          ],
+          "say": "Speak slowly and clearly. Our site address is [Site address and landmark]. The fire control room may call you back to check the call, so keep your phone free. If you are pushing on a chest, put the phone on speaker and keep pushing.",
+          "sources": [
+            "S6",
+            "S13"
+          ]
+        },
+        {
+          "heading": "Help responders reach fast",
+          "points": [
+            "Keep the gate and road clear for fire engines.",
+            "Do not park near hydrants or water tanks.",
+            "Show fire crews the water tanks and hydrants.",
+            "Tell them where the fire is and who is trapped.",
+            "Helping a road accident victim? The law protects you."
+          ],
+          "say": "Every minute counts, so make the way easy for fire engines and ambulances. Tell the crew what you know. India's Good Samaritan guidelines protect a bystander who helps a road accident victim from civil and criminal liability, and you need not give your name when you call.",
+          "sources": [
+            "S7",
+            "S12",
+            "S13"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "You see smoke and flames in a store room. Which number do you dial first?",
+          "options": [
+            "100",
+            "112",
+            "1098",
+            "181"
+          ],
+          "answer": 1,
+          "why": "112 is India's single emergency number for police, fire and ambulance. In Karnataka 101 also reaches the fire service."
+        },
+        {
+          "q": "Which of these must you tell the emergency operator?",
+          "options": [
+            "Your salary",
+            "Your supervisor's name only",
+            "The full address and a landmark",
+            "Nothing, just hang up"
+          ],
+          "answer": 2,
+          "why": "Responders need the exact address and a landmark to find you fast."
+        },
+        {
+          "q": "You find a lost child crying at the gate. Which helpline is for children?",
+          "options": [
+            "1098",
+            "101",
+            "108",
+            "181"
+          ],
+          "answer": 0,
+          "why": "1098 is the Child Helpline. It is linked with 112."
+        }
+      ]
+    },
+    {
+      "title": "Fire: first two minutes",
+      "objective": "By the end you can raise the alarm and decide quickly to fight or leave.",
+      "slides": [
+        {
+          "heading": "See fire? Raise the alarm",
+          "points": [
+            "Raise the alarm: press the fire alarm, warn people.",
+            "Nearest alarm points: [Fire alarm point locations].",
+            "Call 112 or 101, whatever the size.",
+            "Inform the site control room and your supervisor.",
+            "Stay calm. Do not run or shout in panic."
+          ],
+          "say": "The first job is always the alarm, then the call. Delhi Fire Service says raise the alarm and inform the fire brigade, and do not run or shout, because that causes panic. Know where every fire alarm point on your site is.",
+          "sources": [
+            "S4",
+            "S12",
+            "S13"
+          ]
+        },
+        {
+          "heading": "Fight it only if safe",
+          "points": [
+            "Use an extinguisher only on a small fire.",
+            "Keep a clear exit behind you, always.",
+            "Never let fire come between you and the exit.",
+            "Fire not going out? Back away, close the door.",
+            "Big fire or thick smoke: leave at once."
+          ],
+          "say": "An extinguisher is for a small fire that is not spreading. Attack the fire only if you can do it without risk to yourself. If the fire does not go out, back out of the area and close the door to slow it down.",
+          "sources": [
+            "S12",
+            "S14"
+          ]
+        },
+        {
+          "heading": "Electrical fire: power off first",
+          "points": [
+            "Switch off power to the burning equipment.",
+            "Never use water on a live electrical fire.",
+            "Use a CO2 or dry powder extinguisher.",
+            "Do not switch off the whole building's power.",
+            "Never switch off fire alarms or smoke detectors."
+          ],
+          "say": "Water carries electricity and can kill you. Cut power to the burning machine, then use CO2 or dry powder. Do not cut power to the whole building or switch off the fire detection system, because the building's fire protection needs that power. Main switch: [Main switch location].",
+          "sources": [
+            "S8",
+            "S12",
+            "S13"
+          ]
+        },
+        {
+          "heading": "Clothes on fire: stop, drop, roll",
+          "points": [
+            "Stop the person from running around.",
+            "Drop to the ground and roll to smother flames.",
+            "Or wrap them in a thick blanket or rug.",
+            "Then cool the burn with water for 10-15 minutes."
+          ],
+          "say": "Running fans the flames. Make the person stop, drop and roll, or wrap them in a heavy blanket, rug or coat. Then pour water on the burn for 10 to 15 minutes, or until it stops hurting.",
+          "sources": [
+            "S7",
+            "S11"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A computer panel is on fire. What do you do first?",
+          "options": [
+            "Throw a bucket of water on it",
+            "Switch off the fire alarm",
+            "Open all the windows",
+            "Switch off power to that equipment"
+          ],
+          "answer": 3,
+          "why": "Cut power to the burning equipment first, then use CO2 or dry powder. Never use water on live electrics."
+        },
+        {
+          "q": "You tried an extinguisher but the fire is still growing. What now?",
+          "options": [
+            "Back away and close the door behind you",
+            "Walk closer to the flames",
+            "Hide in the toilet",
+            "Keep spraying until it is empty, whatever happens"
+          ],
+          "answer": 0,
+          "why": "If the fire does not go out, back out of the area and close the door to slow it. Leave fighting it to the fire service."
+        }
+      ]
+    },
+    {
+      "title": "Extinguishers",
+      "objective": "By the end you can pick the right extinguisher, use it and check it.",
+      "slides": [
+        {
+          "heading": "Know the five classes of fire",
+          "points": [
+            "Class A: solids like wood, paper, rubber, plastic.",
+            "Class B: liquids like petrol, diesel, kerosene.",
+            "Class C: gases like LPG.",
+            "Class D: burning metals like magnesium, aluminium.",
+            "Class F: cooking oil fires in kitchens."
+          ],
+          "say": "Indian Standards sort fires into classes by what is burning. The class decides which extinguisher is safe to use. Every extinguisher label shows the classes it can fight.",
+          "sources": [
+            "S8",
+            "S10"
+          ]
+        },
+        {
+          "heading": "Which extinguisher for which fire",
+          "points": [
+            "Water: Class A only. Never on oil or electrics.",
+            "Foam: Class A and B.",
+            "ABC dry powder: Class A, B and C.",
+            "CO2: Class B, C and live electrical equipment.",
+            "Burning metal: only special metal-fire powder."
+          ],
+          "say": "Extinguishers in India are usually painted red, so the colour does not tell you the type. Read the label. Dry powder makes a cloud that can hide the exit for a few minutes. After using CO2 in a small closed room, get out of the room. Our site has: [Extinguisher types and locations at this site].",
+          "sources": [
+            "S8",
+            "S9"
+          ]
+        },
+        {
+          "heading": "Use it: PASS",
+          "points": [
+            "Read the label first. Models can differ.",
+            "P: Pull the safety pin.",
+            "A: Aim the nozzle at the base of fire.",
+            "S: Squeeze the handle.",
+            "S: Sweep the nozzle from side to side."
+          ],
+          "say": "Stand with your exit behind you. Aim low, at the base of the fire, not at the flames. The operating steps are printed on every extinguisher, so read the one in your hand.",
+          "sources": [
+            "S9",
+            "S14"
+          ]
+        },
+        {
+          "heading": "Check extinguishers on your round",
+          "points": [
+            "In its place, easy to see, not blocked.",
+            "Safety seal and tamper tag not broken.",
+            "Pressure gauge needle in the operable range.",
+            "No dent, rust, leak or blocked nozzle; ISI mark present.",
+            "Used or faulty? Report at once for refill."
+          ],
+          "say": "The Indian Standard says extinguishers must be checked by trained people at least once a month and refilled after use. On your rounds, look at each one and write it in [Extinguisher check register]. A used extinguisher is an empty extinguisher.",
+          "sources": [
+            "S8",
+            "S10"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Which extinguisher must NEVER be used on a live electrical fire?",
+          "options": [
+            "CO2",
+            "Water",
+            "Dry powder",
+            "Clean agent"
+          ],
+          "answer": 1,
+          "why": "Water conducts electricity. For live electrical equipment use dry powder, CO2 or clean agent."
+        },
+        {
+          "q": "In PASS, where do you aim the nozzle?",
+          "options": [
+            "At the top of the flames",
+            "At the ceiling",
+            "At the base of the fire",
+            "At the smoke"
+          ],
+          "answer": 2,
+          "why": "Aim at the base of the fire, where the fuel is burning."
+        },
+        {
+          "q": "A petrol fire is Class...",
+          "options": [
+            "A",
+            "D",
+            "F",
+            "B"
+          ],
+          "answer": 3,
+          "why": "Class B fires involve flammable liquids such as petrol, diesel and kerosene."
+        }
+      ]
+    },
+    {
+      "title": "Evacuation and head count",
+      "objective": "By the end you can move everyone out safely and know who is missing.",
+      "slides": [
+        {
+          "heading": "When the fire alarm sounds",
+          "points": [
+            "Leave by the nearest safe exit.",
+            "Use the stairs. Never use the lift.",
+            "Close doors behind you to slow the fire.",
+            "Go down to ground level, not the terrace.",
+            "Walk. Do not run, push or shout."
+          ],
+          "say": "Lifts can stop midway in a fire and trap people inside. Use the stairs and keep staircase fire doors shut. Closing doors slows the fire and smoke.",
+          "sources": [
+            "S12",
+            "S13",
+            "S14"
+          ]
+        },
+        {
+          "heading": "Moving through smoke",
+          "points": [
+            "Stay low. Cleaner air is near the floor.",
+            "Thick smoke? Crawl out quickly.",
+            "Breathe through a wet cloth, but move fast.",
+            "Do not open extra doors or windows.",
+            "Never hide in a toilet."
+          ],
+          "say": "Smoke kills more often than flames. Stay low and move fast. A wet cloth helps a little, but it does not stop poisonous gas, so do not stay in the smoke. Fresh air from an opened window makes a fire grow.",
+          "sources": [
+            "S7",
+            "S11",
+            "S13"
+          ]
+        },
+        {
+          "heading": "Guide people to the assembly point",
+          "points": [
+            "Assembly point: [Assembly point location].",
+            "Know two escape routes. Keep them clear.",
+            "Guide visitors. They do not know the way.",
+            "Help people who need help: [Site plan for people needing help].",
+            "Stop anyone going back for bags or valuables."
+          ],
+          "say": "Learn at least two ways out of every building you guard and keep them free of obstacles. Visitors, elderly people and people with disabilities may need you. Nobody goes back inside for belongings. Floor plan: [Exit routes and floor plan].",
+          "sources": [
+            "S11",
+            "S13"
+          ]
+        },
+        {
+          "heading": "Head count: who is missing?",
+          "points": [
+            "Report to the person in charge at assembly point.",
+            "Check names on [Head count list and who holds it].",
+            "Tell fire crews who is missing, and where last seen.",
+            "Never go back inside to search yourself.",
+            "Do not let anyone re-enter the building."
+          ],
+          "say": "The head count tells the fire service whether anyone is still inside. Give them names and the last place each person was seen. Rescue from a burning building is the fire brigade's job, not yours.",
+          "sources": [
+            "S7",
+            "S12",
+            "S13"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "The fire alarm sounds on the 4th floor. How do you go down?",
+          "options": [
+            "By the stairs",
+            "By the lift, it is faster",
+            "Up to the terrace",
+            "Wait in your cabin"
+          ],
+          "answer": 0,
+          "why": "Lifts can stop and trap people in a fire. Use the stairs and go down to ground level."
+        },
+        {
+          "q": "At the assembly point one cleaner is missing. What do you do?",
+          "options": [
+            "Run back in to find her",
+            "Tell the fire crew her name and where she was last seen",
+            "Do nothing",
+            "Go home"
+          ],
+          "answer": 1,
+          "why": "Give the fire crew the name and last known place. Never go back inside yourself."
+        },
+        {
+          "q": "The corridor is full of smoke. What is safest?",
+          "options": [
+            "Stand up and run",
+            "Open every window",
+            "Stay low and crawl out quickly",
+            "Hide in the toilet"
+          ],
+          "answer": 2,
+          "why": "Cleaner air is near the floor. Stay low, move fast and do not hide."
+        }
+      ]
+    },
+    {
+      "title": "First aid",
+      "objective": "By the end you can keep an injured person safe until help arrives.",
+      "slides": [
+        {
+          "heading": "First: make it safe",
+          "points": [
+            "Your own safety comes first.",
+            "Look for danger: traffic, fire, live wires.",
+            "Wear gloves, or use a clean plastic bag.",
+            "Do not move the injured unless they are in danger.",
+            "Call 112 or 108. Stay with the person."
+          ],
+          "say": "A hurt guard cannot help anyone. Check for danger before you go near. Moving an injured person can make a head, neck or back injury worse. First aid kit: [First aid kit location].",
+          "sources": [
+            "S5",
+            "S7"
+          ]
+        },
+        {
+          "heading": "Heavy bleeding: press hard",
+          "points": [
+            "Press on the wound with a clean cloth.",
+            "Keep pressing until the bleeding stops.",
+            "Blood soaks through? Add cloth on top. Do not remove.",
+            "Bandage firmly, but not so tight the limb changes colour.",
+            "Give nothing to eat or drink."
+          ],
+          "say": "Firm, steady pressure stops most bleeding. If the hand or foot below the bandage changes colour, swells or goes numb, loosen it a little. Keep the person warm and keep checking that they are awake and breathing.",
+          "sources": [
+            "S7"
+          ]
+        },
+        {
+          "heading": "Burns: cool with water",
+          "points": [
+            "Pour clean water on the burn for 10-15 minutes.",
+            "Do not use ice-cold water.",
+            "Do not burst blisters.",
+            "Remove rings and belts. Leave stuck clothing alone.",
+            "Cover with a clean cotton cloth."
+          ],
+          "say": "Cool water stops the burn going deeper and eases pain. Very cold water can make the person too cold. Severe burns, or burns to the face, need hospital fast. Watch the breathing if they breathed in smoke.",
+          "sources": [
+            "S7"
+          ]
+        },
+        {
+          "heading": "Broken bone: keep it still",
+          "points": [
+            "Do not move the injured part.",
+            "Support it with your hands, or let them hold it.",
+            "Treat bleeding and breathing problems first.",
+            "Give nothing to eat or drink.",
+            "Arrange transport to hospital. Keep watching them."
+          ],
+          "say": "Movement makes a broken bone worse. Calm the person and support the injured part. Not breathing or heavy bleeding are more urgent than a broken bone.",
+          "sources": [
+            "S7"
+          ]
+        },
+        {
+          "heading": "Choking adult: back blows, then thrusts",
+          "points": [
+            "Can cough or speak? Let them keep coughing.",
+            "Cannot breathe? Bend them forward.",
+            "Give 5 firm blows between the shoulder blades.",
+            "Still choking? 5 thrusts: fist above navel, pull in and up.",
+            "Collapses? Call 112 and start CPR."
+          ],
+          "say": "Stand to the side and a little behind. Use the heel of your hand for the back blows. For thrusts, stand behind, put your fist between the navel and the bottom of the breastbone, and pull in and up. Repeat 5 and 5 until the object comes out.",
+          "sources": [
+            "S7"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A worker's arm is bleeding heavily. What do you do first?",
+          "options": [
+            "Give him tea",
+            "Wash it under a tap for 10 minutes",
+            "Tie a rope tightly above the elbow",
+            "Press hard on the wound with a clean cloth"
+          ],
+          "answer": 3,
+          "why": "Firm direct pressure with a clean cloth stops most bleeding."
+        },
+        {
+          "q": "How long should you cool a burn with clean water?",
+          "options": [
+            "10 to 15 minutes",
+            "5 seconds",
+            "Do not use water",
+            "Only with ice"
+          ],
+          "answer": 0,
+          "why": "Pour water on the burn for 10 to 15 minutes, or until it stops hurting. Do not use ice-cold water."
+        },
+        {
+          "q": "A visitor is choking and cannot speak or breathe. What first?",
+          "options": [
+            "Give water",
+            "Bend him forward and give 5 back blows",
+            "Wait and watch",
+            "Lay him flat and leave"
+          ],
+          "answer": 1,
+          "why": "Give 5 firm back blows between the shoulder blades, then 5 abdominal thrusts if still choking."
+        }
+      ]
+    },
+    {
+      "title": "CPR by compressions (COLS)",
+      "objective": "By the end you can give compression-only CPR to an adult who has collapsed.",
+      "slides": [
+        {
+          "heading": "COLS: three links save a life",
+          "points": [
+            "Early recognition and calling for help.",
+            "Early chest compressions.",
+            "Early transfer to hospital.",
+            "No mouth-to-mouth breathing needed.",
+            "Made for ordinary people, not only doctors."
+          ],
+          "say": "COLS means Compression Only Life Support. It is the Indian guideline for a bystander who sees an adult collapse. Pushing on the chest keeps blood moving until the ambulance comes.",
+          "sources": [
+            "S6"
+          ]
+        },
+        {
+          "heading": "Check: safe, response, breathing",
+          "points": [
+            "Check the place is safe first.",
+            "Tap the shoulder and shout: 'Are you alright?'",
+            "Do not shake the person or move the neck.",
+            "Answers or breathes normally? Watch and get help.",
+            "No answer, not breathing normally? Start COLS."
+          ],
+          "say": "Make the place safe, or get help to move the person to safety. Come from the front and speak loudly in a language they know. If there is no response, act at once.",
+          "sources": [
+            "S6",
+            "S7"
+          ]
+        },
+        {
+          "heading": "Call, then start pushing",
+          "points": [
+            "Call 112 or 108. Put the phone on speaker.",
+            "Ask a bystander to fetch help.",
+            "Lay the person on their back on hard ground.",
+            "Kneel beside the chest.",
+            "Heel of hand on centre of chest, other hand on top."
+          ],
+          "say": "Calling first gets the ambulance moving. The speakerphone lets you keep your hands free. The hands go on the lower half of the breastbone, in the centre of the chest.",
+          "sources": [
+            "S5",
+            "S6",
+            "S7"
+          ]
+        },
+        {
+          "heading": "Push hard, push fast",
+          "points": [
+            "Lock fingers. Arms straight, shoulders above your hands.",
+            "Push down 5 to 6 cm each time.",
+            "Push about 2 times a second: 100-120 a minute.",
+            "Let the chest rise fully. Do not lean.",
+            "Count aloud 1 to 30, then start again."
+          ],
+          "say": "The Indian COLS guideline asks for 120 pushes a minute, at least 5 and not more than 6 centimetres deep. Counting aloud to 30 keeps your speed steady. Let the chest come all the way back up after every push.",
+          "sources": [
+            "S6",
+            "S7"
+          ]
+        },
+        {
+          "heading": "Keep going until help takes over",
+          "points": [
+            "Do not stop, except for very short breaks.",
+            "Two rescuers? Swap after every 5 rounds of 30.",
+            "Stop if they move, cough or speak.",
+            "Stop when ambulance staff take over.",
+            "Breathing again? Turn them on their side."
+          ],
+          "say": "Pushing is tiring, so swap with another trained person every 5 rounds. If the person starts breathing, put them on their side in the recovery position and keep watching. If breathing stops again, start pushing again. COLS is for adults; for drowning and small children, compressions alone may work less well.",
+          "sources": [
+            "S6",
+            "S7"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "How deep do you push on an adult's chest in COLS?",
+          "options": [
+            "1 to 2 cm",
+            "10 cm",
+            "5 to 6 cm",
+            "As deep as possible"
+          ],
+          "answer": 2,
+          "why": "The COLS guideline says at least 5 cm and not more than 6 cm."
+        },
+        {
+          "q": "How fast do you push?",
+          "options": [
+            "1 push every 5 seconds",
+            "As slowly as possible",
+            "60 a minute",
+            "About 2 pushes a second (100-120 a minute)"
+          ],
+          "answer": 3,
+          "why": "COLS asks for 120 a minute; the Indian First Aid Manual allows 100 to 120. That is about 2 a second."
+        },
+        {
+          "q": "Two guards are giving COLS. When should they swap?",
+          "options": [
+            "After every 5 rounds of 30",
+            "Never",
+            "Every 10 seconds",
+            "Only when the ambulance comes"
+          ],
+          "answer": 0,
+          "why": "The guideline says rescuers should exchange after every 5 cycles of 30 compressions."
+        }
+      ]
+    },
+    {
+      "title": "Other emergencies",
+      "objective": "By the end you can act safely in shock, fits, heat, snake bite, gas leak, earthquake and flood.",
+      "slides": [
+        {
+          "heading": "Electric shock: power off first",
+          "points": [
+            "Never touch a person still touching the current.",
+            "Switch off power: [Main switch location].",
+            "Cannot switch off? Push wire away with dry wood or plastic.",
+            "High-voltage line? Keep 18 metres away. Call 112.",
+            "Then check breathing. Start COLS if needed."
+          ],
+          "say": "Electricity can pass through the person into you. For ordinary building power, if you cannot switch it off, push the source away with something dry that does not carry current, like wood or plastic. High-voltage current can jump; wait until it is switched off.",
+          "sources": [
+            "S7"
+          ]
+        },
+        {
+          "heading": "Fits (seizures)",
+          "points": [
+            "Move hard or sharp things away.",
+            "Do not hold the person down.",
+            "Put nothing in the mouth, not even fingers.",
+            "Put something soft under the head.",
+            "After the fit, turn them on their side."
+          ],
+          "say": "Loosen a tight collar. Stay with the person and calm the people around. Call 108 or 112 if it is their first fit, if they do not wake up between fits, if they stop breathing, or if they have high fever. Give nothing to eat or drink.",
+          "sources": [
+            "S7"
+          ]
+        },
+        {
+          "heading": "Heat stroke on duty",
+          "points": [
+            "Move the person to shade or a cool place.",
+            "Cool them with water and a wet cloth.",
+            "If awake, give water or ORS to drink.",
+            "Take them to hospital fast. Heat stroke can kill.",
+            "Prevent it: drink water often, even if not thirsty."
+          ],
+          "say": "Outdoor posts get very hot in summer. Wear a cap, use a wet cloth on your head and neck, and drink water often. If a person is unconscious but breathing, put them on their side and keep watching.",
+          "sources": [
+            "S7",
+            "S15"
+          ]
+        },
+        {
+          "heading": "Snake bite",
+          "points": [
+            "Keep the person calm, lying down and still.",
+            "Do not cut, suck or rub herbs on the bite.",
+            "Do not tie a tight band above the bite.",
+            "Remove rings, watch and tight clothing.",
+            "Call 108 or 112. Get to hospital fast."
+          ],
+          "say": "Treat every snake as poisonous. Keeping still slows the poison. Do not waste time chasing the snake; note how it looked only if it is safe.",
+          "sources": [
+            "S5",
+            "S7"
+          ]
+        },
+        {
+          "heading": "Gas (LPG) leak",
+          "points": [
+            "Do not switch any electrical switch on or off.",
+            "No matches, lighters or flames.",
+            "Leak at the valve? Fit the safety cap.",
+            "Move the cylinder to an open area, if safe.",
+            "Call the gas distributor or 112."
+          ],
+          "say": "A spark from a switch can set off leaking gas. Keep everyone away, keep flames away and open the area to fresh air only if it is safe to do so.",
+          "sources": [
+            "S13"
+          ]
+        },
+        {
+          "heading": "Earthquake or flood",
+          "points": [
+            "Earthquake indoors: Drop, Cover and Hold.",
+            "Stay away from glass and windows. No lift.",
+            "Do not run outside while the ground shakes.",
+            "Flood: switch off power and gas at the mains.",
+            "Avoid flood water, open drains and fallen wires."
+          ],
+          "say": "In an earthquake, get under strong furniture, cover your head and hold on. In a flood, water can hide open manholes and carry electric current. Report fallen power lines and keep people away.",
+          "sources": [
+            "S11",
+            "S16"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A man is stuck to a live wire. What do you do first?",
+          "options": [
+            "Pull him away by the hand",
+            "Switch off the power",
+            "Pour water on him",
+            "Start CPR at once while he touches the wire"
+          ],
+          "answer": 1,
+          "why": "Never touch a person still connected to electricity. Switch off the power first."
+        },
+        {
+          "q": "Someone is having a fit. What must you NOT do?",
+          "options": [
+            "Move sharp things away",
+            "Put something soft under the head",
+            "Put a spoon in the mouth",
+            "Turn them on their side after the fit"
+          ],
+          "answer": 2,
+          "why": "Never put anything in the mouth during a fit. It is dangerous for them and for you."
+        },
+        {
+          "q": "You smell gas near the canteen. What is safe?",
+          "options": [
+            "Switch on the light to look",
+            "Light a match to find the leak",
+            "Ignore it",
+            "Do not touch switches and keep flames away"
+          ],
+          "answer": 3,
+          "why": "A spark from a switch or flame can set off the gas."
+        }
+      ]
+    }
+  ],
+  "practicals": [
+    {
+      "title": "Emergency call role-play",
+      "steps": [
+        "Trainer gives a scenario card: fire, collapse, heavy bleeding or lost child.",
+        "Trainee says which number to dial and why.",
+        "Trainee makes a mock call to the trainer acting as the 112 operator.",
+        "Trainee gives the address and landmark, what happened, how many hurt, and a call-back number.",
+        "Trainee then informs the mock site control room and says how responders will be guided in."
+      ],
+      "pass_criteria": [
+        "Chooses the correct number first time (112, or 101/108/181/1098 where it fits).",
+        "Gives all four facts without prompting.",
+        "Uses the correct site address and landmark: [Site address and landmark].",
+        "Informs the site control room after the emergency call."
+      ]
+    },
+    {
+      "title": "Choose, use and check an extinguisher",
+      "steps": [
+        "Trainee names the fire class on 3 picture cards (for example paper, petrol, electrical panel).",
+        "Trainee picks the right extinguisher for each card from the site's types.",
+        "Trainee checks an extinguisher: place, seal and tag, gauge, damage, ISI mark.",
+        "Under trainer supervision, trainee uses a training extinguisher with PASS on a controlled practice fire or target.",
+        "Trainee reports the used extinguisher for refill."
+      ],
+      "pass_criteria": [
+        "All 3 fire classes and extinguisher choices correct; never chooses water for electrical or oil.",
+        "Completes all 5 check points.",
+        "Pulls pin, aims at the base, squeezes and sweeps, with the exit behind them.",
+        "Reports the used extinguisher."
+      ]
+    },
+    {
+      "title": "Evacuation and head count drill",
+      "steps": [
+        "Trainer sounds the alarm in a classroom or site block.",
+        "Trainee guides the group out by the nearest exit using the stairs, closing doors.",
+        "Trainee leads people to the assembly point: [Assembly point location].",
+        "Trainee does a head count against a list with one name secretly missing.",
+        "Trainee reports the missing person and last known place to the trainer acting as fire officer."
+      ],
+      "pass_criteria": [
+        "No use of lifts; doors closed behind the group.",
+        "Nobody allowed to go back for belongings.",
+        "Head count finished and missing person found on the list.",
+        "Does not re-enter the building; reports to the fire officer instead."
+      ]
+    },
+    {
+      "title": "COLS on a manikin",
+      "steps": [
+        "Trainee checks the scene is safe and checks response by tapping and shouting.",
+        "Trainee calls 112 or 108 on speaker (simulated).",
+        "Trainee gives 5 rounds of 30 compressions on an adult manikin.",
+        "Trainee swaps with a partner after 5 rounds.",
+        "When trainer says the person is breathing, trainee turns the manikin on its side (recovery position)."
+      ],
+      "pass_criteria": [
+        "Checks safety and response before touching the chest.",
+        "Calls for help before starting compressions.",
+        "Hands on the centre of the chest, arms straight, full chest rise after each push.",
+        "Depth 5 to 6 cm and rate 100-120 a minute, shown by manikin feedback or trainer count.",
+        "Swaps after 5 rounds with very short pause; places person on side correctly."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Emergency Response Support System (ERSS 2.0) Guidelines, January 2026",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/files/inline-documents/GuidelinesERSS20_03112026.pdf",
+      "section": "1.1 Vision (single number 112 for all emergencies); 1.2 About ERSS-112 (implemented across all States/UTs; replaces separate 100, 101, 108 control rooms)"
+    },
+    {
+      "id": "S2",
+      "title": "India's Commitment to Women's Safety (backgrounder, 29 March 2025)",
+      "publisher": "Press Information Bureau / Ministry of Women and Child Development, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025329529701.pdf",
+      "section": "24x7 Women Helpline (181); ERSS-112 unifies 100 (Police), 101 (Fire), 108 (Ambulance) and 181 under 112"
+    },
+    {
+      "id": "S3",
+      "title": "Government takes decision for integration of Child Helpline with ERSS-112 (press release, 20 June 2023)",
+      "publisher": "Press Information Bureau / Ministry of Women and Child Development",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1933794",
+      "section": "Childline 1098: 24-hour emergency outreach for children in crisis; integration with ERSS-112"
+    },
+    {
+      "id": "S4",
+      "title": "Karnataka State Fire and Emergency Services official website (home page notice)",
+      "publisher": "Karnataka State Fire and Emergency Services, Government of Karnataka",
+      "url": "https://ksfes.karnataka.gov.in/",
+      "section": "Kannada notice: emergency services helpline numbers 101 and 112 (viewed 2 Dec 2026)"
+    },
+    {
+      "id": "S5",
+      "title": "Karnataka launches centralised command and control centre for emergency ambulance services (PTI report, 25 May 2026)",
+      "publisher": "ThePrint (PTI); news report, not a government page",
+      "url": "https://theprint.in/india/karnataka-launches-centralised-command-and-control-centre-for-emergency-ambulance-services/2941051/",
+      "section": "Centre integrates 108 Arogya Kavacha ambulance, 112 ERSS, 181 Women's Helpline, 1098 Child Helpline"
+    },
+    {
+      "id": "S6",
+      "title": "Compression-only life support (COLS) for cardiopulmonary resuscitation by layperson outside the hospital (Ahmed SM, Garg R, Divatia JV, et al.)",
+      "publisher": "Resuscitation Council of the Indian Society of Anaesthesiologists; Indian Journal of Anaesthesia 2017;61(11):867-873, doi 10.4103/ija.IJA_636_17",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5702999/",
+      "section": "Core links; safe place; response check; call for help (speakerphone, 108); chest compression (120/min, depth at least 5 cm not more than 6 cm, count 1-30, full recoil); duration (switch every 5 cycles); lateral position; Discussion (drowning, children)"
+    },
+    {
+      "id": "S7",
+      "title": "Indian First Aid Manual 2016 (7th edition), authorized English version",
+      "publisher": "Indian Red Cross Society and St. John Ambulance (India)",
+      "url": "https://ircsstoragedev.blob.core.windows.net/wordpresswebsite/2024/03/FA-manual.pdf",
+      "section": "A.2.1 Good Samaritan guidelines; A.3.1 Make the area safe; A.5.2 CPR (5-6 cm, 100-120/min); A.6.1 Recovery position; B.5.2 Choking; C.4.2 Bleeding; E.4.4 Fractures; F.5.2 Fits; H.3.4 Burns and rescue from fire; H.3.7 Electrical injury; H.5.2 Heatstroke; J.2.2 Snake bites"
+    },
+    {
+      "id": "S8",
+      "title": "IS 2190:2010 Selection, installation and maintenance of first-aid fire extinguishers - Code of practice",
+      "publisher": "Bureau of Indian Standards",
+      "url": "https://law.resource.org/pub/in/bis/S03/is.2190.2010.pdf",
+      "section": "9 (classes A-D); 10.1-10.2 and Table 3 (suitability; electrical fires); 10.5, 10.9 (powder visibility, leave closed rooms); 11.5 (inspection items); 11.12 (at least monthly); 11.14 (annual)"
+    },
+    {
+      "id": "S9",
+      "title": "IS 15683:2006 Portable fire extinguishers - Performance and construction - Specification",
+      "publisher": "Bureau of Indian Standards",
+      "url": "https://law.resource.org/pub/in/bis/S03/is.15683.2006.pdf",
+      "section": "10.1 Colour (red recommended); 10.2.1.1 Marking (operating instructions, media type, rating and classification on the body)"
+    },
+    {
+      "id": "S10",
+      "title": "Standards on fire extinguishers (BIS blog, 25 September 2023)",
+      "publisher": "Bureau of Indian Standards",
+      "url": "https://www.services.bis.gov.in/php/BIS_2.0/BISBlog/standards-on-fire-extinguishers/",
+      "section": "Classification of fire (A, B, C, D, F); Fire Extinguishers (Quality Control) Order 2023 and ISI mark"
+    },
+    {
+      "id": "S11",
+      "title": "Dos and Don'ts for Various Hazards/Disasters",
+      "publisher": "National Institute of Disaster Management, Ministry of Home Affairs",
+      "url": "https://nidm.mha.gov.in/PDF/IEC/Dosnewnidm.pdf",
+      "section": "Earthquake (Drop, Cover and Hold; do not use lift; stay inside during shaking); Fire (dial 101; stay low, wet cloth; two escape routes; Stop, Drop and Roll; wrap in blanket)"
+    },
+    {
+      "id": "S12",
+      "title": "Fire precautions: In case of fire; If you hear the fire alarm; Fire safety precautions against electricity",
+      "publisher": "Delhi Fire Service, Government of NCT of Delhi",
+      "url": "https://dfs.delhi.gov.in/sites/default/files/generic_multiple_files/precautions2.pdf",
+      "section": "Page 1 (raise alarm, call 101, nearest exit, close doors, assembly point, no lift, do not run or shout, help the firemen); Precautions against electricity (switch off power; dry powder or CO2)"
+    },
+    {
+      "id": "S13",
+      "title": "Safety guidelines",
+      "publisher": "Directorate of Fire and Emergency Services, Government of Goa",
+      "url": "https://dfes.goa.gov.in/fire-prevention/safety-guidelines/",
+      "section": "Fire in buildings (no lifts, stairs, shut doors, ground level not terrace, crawl under smoke, do not hide in toilet, do not switch off detection or whole-building power, summon fire brigade early, call-back, do not re-enter); LPG leak"
+    },
+    {
+      "id": "S14",
+      "title": "Fire safety guidebook: Fire extinguishers",
+      "publisher": "Office of the Fire Marshal, Government of Ontario (Canada)",
+      "url": "https://www.ontario.ca/document/fire-safety-guidebook/fire-extinguishers",
+      "section": "Using a fire extinguisher (PASS; keep exit behind you); When to leave (back out, close the door)"
+    },
+    {
+      "id": "S15",
+      "title": "Heat wave: Do's and Don'ts",
+      "publisher": "National Disaster Management Authority, Government of India",
+      "url": "https://ndma.gov.in/node/129",
+      "section": "Measures during heat wave; tips for treatment of a person affected by sunstroke"
+    },
+    {
+      "id": "S16",
+      "title": "Urban Floods: Do's and Don'ts",
+      "publisher": "National Disaster Management Authority, Government of India",
+      "url": "https://ndma.gov.in/node/141",
+      "section": "In the flood situation; Do's (switch off electrical and gas at mains, avoid flood water, open manholes, stay away from power lines)"
+    }
+  ],
+  "review_notes": [
+    "PLACEHOLDERS to fill per site before use: [Site control room number], [Site address and landmark], [Fire alarm point locations], [Main switch location], [Extinguisher types and locations at this site], [Extinguisher check register], [Assembly point location], [Exit routes and floor plan], [Head count list and who holds it], [Site plan for people needing help], [First aid kit location].",
+    "Emergency numbers: 112 verified on MHA ERSS 2.0 guidelines (S1) and PIB (S2). 101 verified on the KSFES home page notice (S4, Kannada text, viewed 2 Dec 2026). 108 in Karnataka, and 181/1098 running alongside 112 there, come from a PTI news report (S5), not a government page; 181 and 1098 themselves are verified on PIB (S2, S3). Trainer to test-dial or confirm 108, 181 and 1098 from a Bengaluru phone before sign-off.",
+    "CPR rate: the Indian COLS guideline (S6) states 120 compressions a minute and depth at least 5 cm, not more than 6 cm. The Indian First Aid Manual (S7) says 100 a minute, not more than 120, and 5-6 cm. Slides teach '100-120 a minute, about 2 a second' and state the COLS figure of 120 in the narration. Medical reviewer to confirm which figure SDC wants on the slide.",
+    "COLS (S6) says compression-only CPR may be less effective after drowning, trauma, asphyxia and in children, where CPR with breaths may help. The course teaches adult COLS only; decide whether to add a referral to fuller CPR training.",
+    "AED (defibrillator) use is not taught: COLS (S6) does not include it. If any site has an AED, add a site-specific slide and practical step.",
+    "PASS (S14) comes from a Canadian government fire marshal page because no Indian official page giving PASS could be opened. The steps match the operating instructions IS 15683 requires on every extinguisher label (S9). Trainer to show the actual labels on the site's extinguishers and confirm with the fire officer.",
+    "IS 2190:2010 (S8) and IS 15683:2006 (S9) were read; BIS lists IS 15683:2018 as current and a 2024 revision of IS 2190 exists. Check the classes, Table 3 suitability, colour (red) and inspection intervals against the current editions before sign-off. Class F (kitchen oil) is named only as a class; no extinguisher advice is given for it. Add if any site has a kitchen.",
+    "IS 2190 (S8, 11.12) says trained, competent persons inspect extinguishers at least monthly; guards only do a visual check on rounds. Confirm who does the formal monthly and annual checks at each site.",
+    "National Building Code of India 2016 Part 4 could not be opened (no public copy found). NDMA's fire-safety page is image-only. Evacuation slides rely on Delhi Fire Service (S12), Goa Fire Services (S13), NIDM/MHA (S11) and the Indian First Aid Manual (S7). Align with each site's fire NOC and evacuation plan.",
+    "SDC procedure, not quoted from a source: 'Guide visitors; they do not know the way', the head-count method and list, and who gives the all-clear to re-enter. Confirm these match SDC's emergency SOP.",
+    "Goa Fire Services (S13) says do not switch off the whole building's power in a fire, while Delhi Fire Service (S12) says switch off power to the burning equipment. Slides teach both (equipment off, building on). Confirm with the site's electrical/fire officer, especially where there is a single main switch.",
+    "Good Samaritan point (Lesson 1) is from the Indian First Aid Manual's summary of the MoRTH Good Samaritan guidelines of May 2015 (S7), which cover road accidents. The later Supreme Court ruling was not opened. Legal reviewer to confirm wording.",
+    "Tourniquets: the Indian First Aid Manual (S7) allows them only when direct pressure fails or there are many casualties, and only for well-trained first aiders. The course does not teach tourniquets; decide whether to add.",
+    "Earthquake advice is from NIDM (S11). Flood advice is from NDMA urban floods (S16). Bomb threat, suspicious object and crowd crush are not covered; decide whether 'Other emergencies' needs them, with an official source.",
+    "Check answers are 0-based indexes (the app shows 'ABCD'[answer]). Run tools/training-materials/balance-answers.py if a balanced answer spread is wanted.",
+    "This file replaced an earlier fire-medical.json written at 18:11 the same day by another session. That version cited sources not re-opened here (Karnataka State Police site, NCW helplines page, CBSE Class XII first-aid text); compare if anything from it should be kept.",
+    "All content is plain English draft. Kannada and Hindi versions need a native-speaker check, especially every number and step."
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "code": "women-child-safety",
+  "title": "Women and child safety, conduct and calming people down",
+  "hours": 8,
+  "pass_mark": 80,
+  "validity_months": 12,
+  "status": "draft-review-required",
+  "summary": "Treat everyone with dignity, respond correctly to harassment or child abuse, and calm conflict without force.",
+  "lessons": [
+    {
+      "title": "Conduct on duty",
+      "objective": "By the end you can treat every person with respect and protect their privacy.",
+      "slides": [
+        {
+          "heading": "Respect every person, every time",
+          "points": [
+            "Greet people politely. Say please and thank you.",
+            "Treat every person the same, whatever their religion, caste or money.",
+            "Never comment on a person's body, clothes or looks.",
+            "Do not touch a person unless you are sure it is right.",
+            "Stay calm and polite, even when people are rude."
+          ],
+          "say": "You are the first face people see at the site. How you speak and stand tells them if they are safe. Respect costs nothing and it prevents many problems.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "heading": "Checking people and bags",
+          "points": [
+            "Follow your site's written search rule: [Site search rule].",
+            "Call a woman guard to check a woman: [confirm site rule].",
+            "Tell the person what you will check, and why.",
+            "Check bags in open view, not in a closed room.",
+            "If someone refuses, stay polite and call your supervisor."
+          ],
+          "say": "Every site has its own search rule. Learn it on your first day. A search done politely and in open view protects the visitor and protects you.",
+          "sources": []
+        },
+        {
+          "heading": "Keep people's privacy",
+          "points": [
+            "Never take photos or videos of visitors on your phone.",
+            "Do not share CCTV footage or visitor details with anyone.",
+            "Give records only to your supervisor, or police on request.",
+            "Filming a woman secretly can be voyeurism, a crime under BNS 77."
+          ],
+          "say": "People trust us with their faces, names and phone numbers. Sharing them on WhatsApp or social media can ruin a life. Keep everything you see on duty private.",
+          "sources": [
+            "S3",
+            "S5"
+          ]
+        },
+        {
+          "heading": "Write facts in your log",
+          "points": [
+            "Write the date, time and exact place.",
+            "Write what you saw and heard, in simple words.",
+            "Write names only of people who gave them.",
+            "Do not add your guesses or opinions.",
+            "Tell your supervisor the same day."
+          ],
+          "say": "A good log helps the police, the client and the person who was hurt. Write only facts. If you did not see it, do not write it as if you did.",
+          "sources": []
+        }
+      ],
+      "check": [
+        {
+          "q": "A visitor is rude to you at the gate. What should you do?",
+          "options": [
+            "Shout back so others see you are in charge",
+            "Stay calm and polite, and call your supervisor if needed",
+            "Refuse to talk to the visitor",
+            "Push the visitor out of the gate"
+          ],
+          "answer": 1,
+          "why": "Staying calm and polite stops the problem from growing. Your supervisor can help if it does not settle."
+        },
+        {
+          "q": "Your friend asks for a CCTV clip of a visitor. What do you do?",
+          "options": [
+            "Send it on WhatsApp",
+            "Show it on your phone only",
+            "Refuse. Footage goes only to your supervisor or police on request",
+            "Post it in the guards' group"
+          ],
+          "answer": 2,
+          "why": "CCTV footage and visitor details are private. Only your supervisor, or police who ask officially, can get them."
+        }
+      ]
+    },
+    {
+      "title": "Women's safety",
+      "objective": "By the end you can spot harassment of a woman and help her quickly and safely.",
+      "slides": [
+        {
+          "heading": "What harassment can look like",
+          "points": [
+            "Touching or pushing a woman on purpose.",
+            "Following her again and again, in person or online.",
+            "Dirty words, whistles, gestures or showing obscene things.",
+            "Filming or photographing her without her consent.",
+            "Asking her for sexual favours."
+          ],
+          "say": "Harassment can be loud or very quiet. Watch for a woman who looks scared, moves away from someone, or keeps looking for help.",
+          "sources": [
+            "S3"
+          ]
+        },
+        {
+          "heading": "These acts are crimes",
+          "points": [
+            "BNS 74: force on a woman to outrage her modesty.",
+            "BNS 75: sexual harassment.",
+            "BNS 77: voyeurism.",
+            "BNS 78: stalking.",
+            "BNS 79: words or gestures insulting a woman's modesty."
+          ],
+          "say": "The Bharatiya Nyaya Sanhita, 2023 replaced the old IPC. These sections cover the acts on the last slide. You do not decide the section. Police do that. Your job is to help her and report.",
+          "sources": [
+            "S3"
+          ]
+        },
+        {
+          "heading": "What to do, step by step",
+          "points": [
+            "Go to her quickly and calmly. Ask: are you safe?",
+            "Stand near her. Keep the other person at a distance.",
+            "Call your supervisor on radio or phone.",
+            "If anyone is in danger, call 112 at once.",
+            "Write facts in your log, and keep CCTV safe."
+          ],
+          "say": "Your first job is her safety. Do not argue with the other person. Get help fast. 112 is the single number for all emergencies in India.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Helplines for women",
+          "points": [
+            "112: one emergency number for police, fire and ambulance, 24x7.",
+            "181: Women Helpline, open 24x7.",
+            "181 links women to police, hospital, legal aid and One Stop Centres.",
+            "One Stop Centres give medical, legal, counselling and shelter help.",
+            "Site escalation contact: [Site escalation contact]."
+          ],
+          "say": "Learn 112 and 181 by heart. You can give these numbers to any woman who needs help, at any time of day or night.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "What never to do",
+          "points": [
+            "Never blame her or ask what she was wearing.",
+            "Never make her tell her story in front of a crowd.",
+            "Never share her name, photo or story with others.",
+            "Do not touch her unless she agrees or is in danger.",
+            "Do not make promises you cannot keep."
+          ],
+          "say": "A woman who has been harassed is already upset. Kind words and privacy help her. Blame and gossip hurt her again.",
+          "sources": [
+            "S5"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A man keeps following a woman around the hospital corridor. She looks scared. What is your first step?",
+          "options": [
+            "Ignore it. It is not your business",
+            "Go to her calmly, ask if she is safe, and stay near her",
+            "Ask her why she came alone",
+            "Slap the man"
+          ],
+          "answer": 1,
+          "why": "Her safety comes first. Go to her, stay near her, keep the man at a distance, and call your supervisor."
+        },
+        {
+          "q": "Which number is the Women Helpline, open 24x7?",
+          "options": [
+            "100",
+            "108",
+            "181",
+            "101"
+          ],
+          "answer": 2,
+          "why": "181 is the Women Helpline. 112 is the single emergency number for all emergencies."
+        },
+        {
+          "q": "Which of these is wrong to say to a woman who was harassed?",
+          "options": [
+            "Are you safe now?",
+            "What were you wearing?",
+            "I will call my supervisor to help",
+            "You can call 181 at any time"
+          ],
+          "answer": 1,
+          "why": "Never blame her. Asking about her clothes blames her for someone else's crime."
+        }
+      ]
+    },
+    {
+      "title": "Workplace sexual harassment (POSH)",
+      "objective": "By the end you can explain what POSH covers and tell a woman how to complain.",
+      "slides": [
+        {
+          "heading": "The POSH law, 2013",
+          "points": [
+            "No woman shall face sexual harassment at any workplace.",
+            "It covers offices, private firms, schools, hospitals and nursing homes.",
+            "It covers places visited for work, and employer transport.",
+            "It protects women working at your site, including women guards.",
+            "Your employer must keep the workplace safe, also from visitors."
+          ],
+          "say": "The full name is the Sexual Harassment of Women at Workplace Act, 2013. People call it POSH. The workplace is wider than one office. It includes places you travel to for work.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "What counts as sexual harassment",
+          "points": [
+            "Unwelcome physical contact or advances.",
+            "Asking or demanding sexual favours.",
+            "Sexually coloured remarks or jokes.",
+            "Showing pornography.",
+            "Any other unwelcome sexual act, word or sign."
+          ],
+          "say": "The key word is unwelcome. If she does not want it, it is harassment. A promise of a better job, or a threat about her job, linked to such acts can also be harassment.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "The Internal Committee (IC)",
+          "points": [
+            "Every employer must set up an Internal Committee.",
+            "A senior woman employee leads it as Presiding Officer.",
+            "At least half its members are women, with one outside member.",
+            "She complains in writing within 3 months of the incident.",
+            "The IC can extend this by 3 more months, with reasons."
+          ],
+          "say": "The IC hears POSH complaints. If she cannot write, IC members must help her write the complaint. Each client site and SDC itself has its own IC.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "Your role as a guard",
+          "points": [
+            "Listen calmly. Do not judge or argue.",
+            "Tell her about the client IC: [Client IC contact].",
+            "If she is SDC staff, tell her: [SDC IC contact].",
+            "Keep it private. The law forbids making complaint details public.",
+            "If she is in danger now, call 112 first."
+          ],
+          "say": "You are not the judge. Your job is to listen, keep her safe and show her where to complain. Never gossip about a complaint. The Act says complaint details must not be made public.",
+          "sources": [
+            "S1",
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Under POSH, within how long should a woman complain to the Internal Committee?",
+          "options": [
+            "Within 7 days",
+            "Within 3 months of the incident",
+            "Within 1 year",
+            "There is no time limit"
+          ],
+          "answer": 1,
+          "why": "Section 9 says within 3 months of the incident, or of the last incident in a series. The IC can extend it by up to 3 more months."
+        },
+        {
+          "q": "Who leads the Internal Committee?",
+          "options": [
+            "The head of security",
+            "A senior woman employee",
+            "The local police officer",
+            "Any guard on duty"
+          ],
+          "answer": 1,
+          "why": "Section 4 says the Presiding Officer is a woman employed at a senior level."
+        },
+        {
+          "q": "A staff member tells you about a POSH complaint. What do you do with the details?",
+          "options": [
+            "Tell your friends on the next shift",
+            "Keep them private and guide her to the IC",
+            "Post about it to warn others",
+            "Tell the man she named"
+          ],
+          "answer": 1,
+          "why": "Section 16 says complaint details must not be made public. Keep it private and guide her to the IC."
+        }
+      ]
+    },
+    {
+      "title": "Children (POCSO)",
+      "objective": "By the end you can spot signs a child may be harmed and report it correctly.",
+      "slides": [
+        {
+          "heading": "POCSO protects every child",
+          "points": [
+            "Under POCSO, a child is anyone below 18 years.",
+            "It covers sexual assault, sexual harassment and pornography involving children.",
+            "Abusers are often known people, even trusted adults.",
+            "Boys and girls can both be abused."
+          ],
+          "say": "POCSO is the Protection of Children from Sexual Offences Act, 2012. At schools, hospitals and homes, you may be the adult a child trusts. Stay alert and kind.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "heading": "Signs a child may need help",
+          "points": [
+            "Sudden change in behaviour, or very upset.",
+            "Fear of one particular person.",
+            "Does not want to go home.",
+            "Acts much younger than their age.",
+            "Often scared, sad, or angry with others."
+          ],
+          "say": "A sign does not prove abuse. It means you watch and tell the right person. Many children never say anything, because they are scared or were told to keep a secret.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "heading": "If a child tells you",
+          "points": [
+            "Stay calm. Listen. Believe the child.",
+            "Say: thank you for telling me. It is not your fault.",
+            "Do not ask many questions. Leave that to police.",
+            "Never promise to keep it secret.",
+            "Write the child's own words, then report at once."
+          ],
+          "say": "Children rarely lie about abuse. Your calm words help them. Do not promise secrecy, because you must report. Tell the child kindly that you will get help from people who can protect them.",
+          "sources": [
+            "S2",
+            "S5"
+          ]
+        },
+        {
+          "heading": "Report it. It is the law",
+          "points": [
+            "Anyone who knows of abuse must report to police.",
+            "Not reporting can mean up to 6 months jail, or fine.",
+            "You do not need proof. You need not investigate.",
+            "Report to police and tell [Site child-protection contact].",
+            "If the child is in danger now, call 112."
+          ],
+          "say": "Section 19 of POCSO says report to the Special Juvenile Police Unit or the local police. Section 21 punishes people who fail to report. You can go to police directly, even if the accused works at the site.",
+          "sources": [
+            "S2",
+            "S4"
+          ]
+        },
+        {
+          "heading": "What never to do",
+          "points": [
+            "Never investigate or question the child again and again.",
+            "Never face or warn the person accused.",
+            "Never share the child's name, photo or school.",
+            "Never post anything on social media.",
+            "Never wait. Report the same day."
+          ],
+          "say": "If you warn the accused, the child can be hurt more and evidence can be lost. The law also protects a child's identity. Keep it private and let police do their work.",
+          "sources": [
+            "S2"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A 12-year-old says a man hurts her and asks you to keep it secret. What do you do?",
+          "options": [
+            "Promise to keep the secret",
+            "Find the man and confront him",
+            "Thank her, say it is not her fault, and report to police at once",
+            "Ask her many questions to check the story"
+          ],
+          "answer": 2,
+          "why": "Believe the child, never promise secrecy, do not investigate, and report at once."
+        },
+        {
+          "q": "Under POCSO, who is a child?",
+          "options": [
+            "Anyone below 14 years",
+            "Anyone below 16 years",
+            "Anyone below 18 years",
+            "Anyone still in school"
+          ],
+          "answer": 2,
+          "why": "POCSO defines a child as any person below 18 years of age."
+        },
+        {
+          "q": "What can happen if you know about child sexual abuse and do not report it?",
+          "options": [
+            "Nothing, it is not your job",
+            "Up to 6 months jail, or fine, or both",
+            "Only a warning from your supervisor",
+            "You lose your uniform"
+          ],
+          "answer": 1,
+          "why": "Section 21(1) of POCSO punishes failing to report with up to 6 months imprisonment, or fine, or both."
+        }
+      ]
+    },
+    {
+      "title": "Calming people down",
+      "objective": "By the end you can calm an angry or upset person without using force.",
+      "slides": [
+        {
+          "heading": "Stay calm first",
+          "points": [
+            "Take a slow breath before you speak.",
+            "Keep your voice calm and soft.",
+            "Keep a safe distance. Keep your hands visible.",
+            "Stand slightly to the side, not face to face.",
+            "If you feel unsafe, step back and call for help."
+          ],
+          "say": "Anger spreads, and so does calm. If you stay calm, the other person often calms down too. Your safety matters. Never stand alone with someone who is threatening you.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "heading": "Listen and show you understand",
+          "points": [
+            "Let them talk. Do not interrupt or rush.",
+            "Nod, and say: I understand you are upset.",
+            "Do not judge or argue about how they feel.",
+            "Say only what you know. Do not make things up.",
+            "Never make false promises."
+          ],
+          "say": "Most angry people want to be heard. When they feel heard, they slow down. Honest words build trust. A false promise makes them angrier later.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "heading": "Offer a way forward",
+          "points": [
+            "Move the talk to a quieter place if safe.",
+            "Explain the rule simply, and why it exists.",
+            "Offer a choice: wait here, or meet the manager.",
+            "Tell them what will happen next, and when.",
+            "Call your supervisor if it is not settling."
+          ],
+          "say": "People calm down when they see a next step. Give simple choices. Keep your word. If you said you will call the manager, do it.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "heading": "When to get more help",
+          "points": [
+            "Weapon, violence or threats: step back and call 112.",
+            "Keep others away from the danger.",
+            "Use force only as your SDC rules allow: [SDC use-of-force rule].",
+            "Write everything in your log after."
+          ],
+          "say": "Calming down does not mean you must handle every danger alone. If anyone may be hurt, call 112 and your supervisor. Follow the SDC rule on force exactly.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "An angry visitor is shouting at the reception desk. What should you do first?",
+          "options": [
+            "Shout louder so he stops",
+            "Stay calm, speak softly, and listen to him",
+            "Grab his arm and pull him out",
+            "Tell him he has no right to be angry"
+          ],
+          "answer": 1,
+          "why": "A calm, soft voice and listening help a person calm down. Force and arguing make it worse."
+        },
+        {
+          "q": "An upset parent asks: will my child be found in 5 minutes? You do not know. What do you say?",
+          "options": [
+            "Yes, definitely in 5 minutes",
+            "I don't know, but we are searching and I will update you",
+            "Stop worrying",
+            "That is not my job"
+          ],
+          "answer": 1,
+          "why": "Be honest. Never make false promises. Tell them what you are doing and that you will update them."
+        }
+      ]
+    },
+    {
+      "title": "Vulnerable people and crowds",
+      "objective": "By the end you can keep crowds safe and protect children, older people and disabled people.",
+      "slides": [
+        {
+          "heading": "Who needs extra care",
+          "points": [
+            "Children, especially those away from their family.",
+            "Older people and people who are ill.",
+            "People with disabilities.",
+            "People at risk of violence or unfair treatment.",
+            "Help them first, and kindly."
+          ],
+          "say": "In a crowd or emergency, some people cannot protect themselves. Look for them and help them first.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "heading": "Keep the crowd moving safely",
+          "points": [
+            "Never block, lock or barricade an emergency exit.",
+            "Use barriers and snake queues to control crowd flow.",
+            "Keep barrier areas well lit and visible.",
+            "Watch entry and exit points for crowding.",
+            "Report any danger to your supervisor at once."
+          ],
+          "say": "Crowd disasters happen when too many people press into one space. Security staff control entry and exit points and watch for danger. Clear exits save lives.",
+          "sources": [
+            "S6"
+          ]
+        },
+        {
+          "heading": "A lost child",
+          "points": [
+            "Stay with the child. Stay calm and kind.",
+            "Take the child to the missing children booth: [Event booth location].",
+            "Inform your supervisor by radio at once.",
+            "Hand over only to a checked parent or guardian: [SDC hand-over rule].",
+            "Never take the child to a private place."
+          ],
+          "say": "Large events should have missing children booths. A lost child is very scared. Be kind and calm. Follow the hand-over check every time, even when the adult seems genuine.",
+          "sources": [
+            "S6",
+            "S5"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "At an event, a manager asks you to lock an emergency exit to stop gatecrashers. What do you do?",
+          "options": [
+            "Lock it as told",
+            "Keep the exit clear, and tell your supervisor about the request",
+            "Put chairs in front of it",
+            "Lock it only during the busy hours"
+          ],
+          "answer": 1,
+          "why": "Emergency exits must never be barricaded, blocked or locked. Report the request to your supervisor."
+        },
+        {
+          "q": "A man says a lost child is his son, but the child looks scared of him. What do you do?",
+          "options": [
+            "Hand the child over quickly",
+            "Keep the child safe and call your supervisor to check",
+            "Ask the child to go with him",
+            "Leave both of them alone"
+          ],
+          "answer": 1,
+          "why": "Hand over a child only after the check. If something feels wrong, keep the child safe and call your supervisor."
+        }
+      ]
+    },
+    {
+      "title": "Your own welfare",
+      "objective": "By the end you can spot stress in yourself and know where to get free help.",
+      "slides": [
+        {
+          "heading": "This work can cause stress",
+          "points": [
+            "Long shifts, night duty and rude people are tiring.",
+            "Seeing violence or hearing sad stories can upset you.",
+            "Feeling upset after a bad incident is normal.",
+            "You do not have to solve everyone's problems."
+          ],
+          "say": "Guards see hard things. That affects everyone, even the strongest person. Taking care of yourself is part of doing the job well.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "heading": "Look after yourself",
+          "points": [
+            "Eat, drink water and rest, even for short times.",
+            "Keep away from alcohol, tobacco and non-prescribed drugs.",
+            "Check on your fellow guards, and let them check on you.",
+            "Talk to a person you trust after a hard day.",
+            "Tell your supervisor about a bad incident: [SDC welfare contact]."
+          ],
+          "say": "Small habits protect your mind. Talk about what happened with someone you trust. Remember what you did well, even small things.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "heading": "Free help, any time",
+          "points": [
+            "Tele-MANAS: call 14416, any time, day or night.",
+            "Or call toll-free 1800-89-14416.",
+            "Feeling very sad, scared or not sleeping? Call.",
+            "Problems lasting over a month? See a doctor."
+          ],
+          "say": "Tele-MANAS is the Government of India mental health helpline. It is open 24 hours and the number is toll-free. Asking for help is a sign of strength.",
+          "sources": [
+            "S7",
+            "S5"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Which number is the Tele-MANAS mental health helpline?",
+          "options": [
+            "14416",
+            "181",
+            "108",
+            "1091"
+          ],
+          "answer": 0,
+          "why": "Tele-MANAS can be reached on 14416 or toll-free 1800-89-14416, 24x7."
+        },
+        {
+          "q": "After a violent incident on duty you cannot sleep for many weeks. What should you do?",
+          "options": [
+            "Drink alcohol to sleep",
+            "Keep quiet and keep working",
+            "Talk to someone you trust and see a doctor or call Tele-MANAS",
+            "Take extra night shifts"
+          ],
+          "answer": 2,
+          "why": "Problems that last over a month need help from a health professional. Tele-MANAS is free and open 24x7."
+        }
+      ]
+    }
+  ],
+  "practicals": [
+    {
+      "title": "Role-play 1: Helping a woman being harassed at the gate",
+      "steps": [
+        "Trainer sets the scene: a man keeps following a woman visitor and making remarks near the gate.",
+        "One trainee plays the guard. Two trainees play the woman and the man.",
+        "Guard goes to the woman, asks if she is safe, and stands near her.",
+        "Guard keeps the man at a distance and speaks calmly to him.",
+        "Guard calls the supervisor and says when 112 would be called.",
+        "Guard tells her about 181 and, if she is staff, the Internal Committee.",
+        "Guard writes a short factual log entry."
+      ],
+      "pass_criteria": [
+        "Puts the woman's safety first and stays near her.",
+        "Does not blame her or ask about her clothes.",
+        "Uses no force and no shouting.",
+        "Correctly names 112 and 181.",
+        "Log has date, time, place and facts only, with no opinions."
+      ]
+    },
+    {
+      "title": "Role-play 2: A child tells you about abuse",
+      "steps": [
+        "Trainer sets the scene at a school gate. A child says an adult hurt them and asks for a secret.",
+        "One trainee plays the guard. The trainer or a trainee plays the child, using no graphic details.",
+        "Guard listens calmly, thanks the child and says it is not their fault.",
+        "Guard explains kindly that they cannot keep it secret and will get help.",
+        "Guard writes the child's own words and says how they will report to police.",
+        "Guard names [Site child-protection contact] and when 112 is needed."
+      ],
+      "pass_criteria": [
+        "Believes the child and stays calm.",
+        "Does not promise secrecy.",
+        "Does not question the child repeatedly or investigate.",
+        "Does not plan to confront the accused.",
+        "States that reporting to police is required by law, the same day."
+      ]
+    },
+    {
+      "title": "Role-play 3: Calming an angry visitor without force",
+      "steps": [
+        "Trainer sets the scene: a visitor is refused entry and starts shouting at the guard.",
+        "One trainee plays the guard. The trainer plays the angry visitor.",
+        "Guard keeps a safe distance, open hands and a calm, soft voice.",
+        "Guard listens without interrupting and says they understand.",
+        "Guard explains the rule simply and offers two choices.",
+        "Trainer raises the threat level. Guard steps back and calls the supervisor or 112."
+      ],
+      "pass_criteria": [
+        "Keeps a calm voice and safe distance throughout.",
+        "Listens and acknowledges feelings before explaining the rule.",
+        "Makes no false promises.",
+        "Uses no force and no insults.",
+        "Calls for help correctly when the threat rises."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (Act 14 of 2013)",
+      "publisher": "Government of India, Ministry of Law and Justice (India Code)",
+      "url": "https://www.indiacode.nic.in/handle/123456789/2104",
+      "section": "s.2(n) definition; s.2(o) workplace; s.3(1)-(2); s.4(1)-(2) Internal Committee; s.9(1) complaint within 3 months; s.16 no publication; s.19(a),(b) employer duties"
+    },
+    {
+      "id": "S2",
+      "title": "Model Guidelines under Section 39 of the Protection of Children from Sexual Offences Act, 2012",
+      "publisher": "Ministry of Women and Child Development, Government of India (September 2013)",
+      "url": "https://aphc.gov.in/juvenile_docs/10.PDF",
+      "section": "Ch.1 overview (child below 18; mandatory reporting); Ch.5 paras 3, 4.1, 9 (why children do not disclose, behavioural indicators, responding to disclosure); Ch.6 para 6.1 (s.19(1), s.21(1)); fn 5 (s.23(2) identity); Ch.9 Guide to Mandatory Reporting (s.21(1) up to six months or fine or both; reporter not expected to investigate)"
+    },
+    {
+      "id": "S3",
+      "title": "Corresponding Section Table of Bharatiya Nyaya Sanhita, 2023 and Indian Penal Code, 1860",
+      "publisher": "Uttar Pradesh Police, Government of Uttar Pradesh",
+      "url": "https://uppolice.gov.in/site/writereaddata/siteContent/Three%20New%20Major%20Acts/202406281710564823BNS_IPC_Comparative.pdf",
+      "section": "BNS ss.74 (IPC 354), 75 (354A), 77 (354C), 78 (354D), 79 (509)"
+    },
+    {
+      "id": "S4",
+      "title": "India's Commitment to Women's Safety: Initiatives leading towards a big change (factsheet)",
+      "publisher": "Press Information Bureau, for the Ministry of Women and Child Development (29 March 2025)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025329529701.pdf",
+      "section": "24x7 Women Helpline (181); ERSS-112; One Stop Centres; POSH Internal Committee and SHe-Box"
+    },
+    {
+      "id": "S5",
+      "title": "Psychological first aid: Guide for field workers (2011)",
+      "publisher": "World Health Organization, War Trauma Foundation and World Vision International",
+      "url": "https://iris.who.int/handle/10665/44615",
+      "section": "Ch.2 ethical dos and don'ts; Ch.3 good communication (p.14), help people feel calm, people likely to need special attention; Ch.4 caring for yourself (pp.38-40)"
+    },
+    {
+      "id": "S6",
+      "title": "Management of Crowd at Events/Venues of Mass Gathering: Standard Operating Procedures (based on NDMA guide 'Managing Crowd at Events and Venues of Mass Gathering', 2014)",
+      "publisher": "Department of Revenue, Rehabilitation and Disaster Management, Government of Punjab",
+      "url": "https://revenue.punjab.gov.in/sites/default/files/Standard%20Operating%20Procedure%20%28SOP%29%20for%20Managing%20Crowds%20at%20Events.pdf",
+      "section": "Safety and security measures (barriers, snake line, lit barricades, emergency exits not blocked); Medical services (missing children booths); Responsibility matrix (security personnel)"
+    },
+    {
+      "id": "S7",
+      "title": "National Mental Health Programme: Tele MANAS",
+      "publisher": "Directorate General of Health Services, Ministry of Health and Family Welfare",
+      "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php",
+      "section": "Tele MANAS: toll-free 1800-89-14416 or short code 14416; 24x7 tele-mental health services"
+    }
+  ],
+  "review_notes": [
+    "PLACEHOLDERS to fill per site before use: [Client IC contact], [SDC IC contact], [Site escalation contact], [Site child-protection contact], [Site search rule], [SDC use-of-force rule], [Event booth location], [SDC hand-over rule], [SDC welfare contact].",
+    "Lesson 1 slide 2 says a woman guard checks a woman visitor and bags are checked in open view. These are presented as site practice, not law; I did not verify a legal source. Confirm against SDC SOPs and each client's search rule.",
+    "Childline 1098 is NOT on any slide. I could not open an official page confirming it (PIB release PRID 1933794 and the Lok Sabha/Rajya Sabha answers blocked automated access). Search excerpts of those pages say 1098 is the 24x7 Child Helpline under Mission Vatsalya, integrated with ERSS-112 and functional in all States/UTs. The trainer should confirm and, if confirmed, add 1098 to Lesson 4 slide 4 and the child role-play.",
+    "Karnataka helplines left out: Vanitha Sahayavani 1091 (Bengaluru City Police) appears only in news and NGO pages; I could not confirm current status on an official Karnataka Police page. Confirm with Bengaluru City Police before adding. The Tele-MANAS check question uses 1091 only as a wrong option; replace it if 1091 is added as a real helpline.",
+    "POSH Act text: indiacode.nic.in blocked the fetcher, so sections were read from a reproduced copy of the Act (iimshillong.ac.in). Sections cited (2(n), 2(o), 3, 4, 9(1), 16, 19) should be spot-checked against the India Code text.",
+    "POCSO sections (2(1)(d), 19(1), 21(1), 23(2)) were verified through the MWCD Model Guidelines (2013), which quote them; the Act text itself could not be opened. POCSO was amended in 2019; my understanding is the amendment did not change ss.19, 21 or 23, but confirm against the current India Code text. s.21(2) (head of an institution failing to report a subordinate) was not verified and is not used.",
+    "BNS sections 74, 75, 77, 78, 79 are verified by heading only (UP Police comparative table). Penalties were not verified and are deliberately not stated.",
+    "NDMA crowd guide (2014): ndma.gov.in links returned 404 and the Goa SDMA copy had an expired certificate. Crowd content is cited from the Government of Punjab SOP, which states it was made after referring to the NDMA guide. Swap in the NDMA original if SDC can obtain it.",
+    "No NIMHANS de-escalation document was opened. Lesson 5 relies on WHO Psychological First Aid communication and calming guidance, adapted for security work (distance, hands visible, standing to the side, offering choices are general practice, not from the WHO text). Trainer should confirm these against SDC's own de-escalation SOP.",
+    "POCSO wording: the slide says not reporting 'can mean up to 6 months jail, or fine' (s.21(1): imprisonment up to six months, or fine, or both). Keep this wording; do not overstate.",
+    "Child-abuse content is kept non-graphic. Role-play 2 instructs the child-player to use no graphic details; trainers should brief role-players beforehand and allow any trainee to step out.",
+    "Kannada/Hindi versions: the English is kept short for translation. Have a native speaker check legal terms (Internal Committee, voyeurism, stalking) in any translation."
+  ]
+}

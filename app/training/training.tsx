@@ -7,7 +7,10 @@ import {
   Download,
   Search,
   ArrowRight,
+  PlayCircle,
 } from "lucide-react";
+import Link from "next/link";
+import { materialSlugFor } from "@/lib/training/materials";
 import {
   Dialog,
   DialogContent,
@@ -482,6 +485,14 @@ function Academy() {
                     ? `${c.validity_months} months validity`
                     : "No expiry"}
                 </small>
+                {materialSlugFor(c.title) && (
+                  <Link
+                    className="ops-button"
+                    href={`/training/materials/${materialSlugFor(c.title)}`}
+                  >
+                    <PlayCircle size={15} /> Course materials
+                  </Link>
+                )}
                 {trainer && (
                   <button
                     className="ops-button secondary"

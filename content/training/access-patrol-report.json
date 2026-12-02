@@ -1,0 +1,748 @@
+{
+  "code": "access-patrol-report",
+  "title": "Access control, patrolling and report writing",
+  "hours": 12,
+  "pass_mark": null,
+  "validity_months": null,
+  "status": "draft-review-required",
+  "summary": "Learn to run a gate, walk a patrol round and write a clear, true report.",
+  "lessons": [
+    {
+      "title": "Running a gate",
+      "objective": "By the end you can take over, run and hand over a gate post correctly.",
+      "slides": [
+        {
+          "heading": "Your job at the gate",
+          "points": [
+            "Let in only people, vehicles and goods with permission.",
+            "Stop anyone or anything without a valid pass.",
+            "Write every entry and exit in the register.",
+            "Tell your supervisor about any problem, quickly."
+          ],
+          "say": "The gate is the front door of the site. The national Security Guard standard says a guard checks who and what comes in and goes out. A guard stops anything without valid permission, keeps the registers, and reports problems to the supervisor.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Wear and carry the right things",
+          "points": [
+            "Wear your photo ID card above the waist, clearly seen.",
+            "Carry a notebook and pen on every duty.",
+            "Wear arm badge, chest badge, whistle, laced shoes and cap.",
+            "Never wear police or army style uniform."
+          ],
+          "say": "The law says you must carry the photo ID card your agency gives you and show it when an inspecting officer asks. The 2020 Model Rules say you wear it on your outer clothes above the waist, and you always carry a notebook and pen. Wearing a police or armed forces uniform, or one that looks like it, can mean up to one year in jail, a fine, or both.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "heading": "Starting your gate shift",
+          "points": [
+            "Reach early and take the briefing from the guard leaving.",
+            "Check registers, passes, keys and equipment are all there.",
+            "Test torch, phone or radio, and the barrier.",
+            "Read the post orders for this site."
+          ],
+          "say": "The national standard asks guards to give a proper briefing at every shift change. It also asks you to check access control equipment and report any fault. The exact steps for each site are SDC procedure and are written in the post orders: [Site post orders].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "When the barrier or system fails",
+          "points": [
+            "Never leave the gate open and unattended.",
+            "Switch to checking by hand and the paper register.",
+            "Report the fault to your supervisor at once.",
+            "Write the time of failure and repair in the book."
+          ],
+          "say": "Boom barriers, card readers and smart gates can break down. The national standard says a guard must report the fault and carry on access control by hand. The gate stays controlled even when the machine stops.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Where must you wear your photo ID card on duty?",
+          "options": [
+            "In your pocket",
+            "On your outer clothes, above the waist",
+            "In your bag",
+            "Only when someone asks"
+          ],
+          "answer": 1,
+          "why": "The 2020 Model Rules say the card is worn on the outermost clothing, above the waist, where it is easy to see."
+        },
+        {
+          "q": "The boom barrier stops working. What do you do?",
+          "options": [
+            "Keep the barrier open and let traffic pass",
+            "Close the gate and go for tea",
+            "Check by hand, use the paper register and report the fault",
+            "Wait for the next shift to fix it"
+          ],
+          "answer": 2,
+          "why": "The national standard says you carry on access control by hand and report the equipment fault."
+        },
+        {
+          "q": "What must every guard carry on duty, by law?",
+          "options": [
+            "A mobile phone",
+            "A notebook and a pen",
+            "A lathi",
+            "Cash"
+          ],
+          "answer": 1,
+          "why": "Rule 14(3) of the 2020 Model Rules says every guard carries a notebook and a writing instrument."
+        }
+      ]
+    },
+    {
+      "title": "Visitors and passes",
+      "objective": "By the end you can check a visitor, issue a pass and take it back.",
+      "slides": [
+        {
+          "heading": "Check every visitor",
+          "points": [
+            "Greet politely and ask whom they want to meet.",
+            "Ask for a photo ID and read it carefully.",
+            "Match the face with the photo.",
+            "Call the host and get approval first.",
+            "Seat the visitor in the waiting area."
+          ],
+          "say": "The training syllabus in the 2020 Model Rules includes examining identity papers, and reading the English letters and numbers on them. The national standard says a guard confirms who the person is, why they came, and whether they are allowed in. Then the guard informs the staff member they came to meet.",
+          "sources": [
+            "S2",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Fill the visitor register",
+          "points": [
+            "Write date, name, phone, ID type and number.",
+            "Write whom they meet and why.",
+            "Write time in and the pass number given.",
+            "Write time out when they leave.",
+            "Write clearly; never tear or overwrite a page."
+          ],
+          "say": "The national standard asks for accurate visitor records, on paper or in an app. The exact columns come from the site format: [Site visitor register format]. Keep the register away from outsiders. The law says a guard must not share work information except with the employer, or as police or the law require.",
+          "sources": [
+            "S1",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Give and take back passes",
+          "points": [
+            "Give a pass only after the host approves.",
+            "Ask the visitor to wear the pass where it shows.",
+            "Collect the pass when the visitor leaves.",
+            "Match the pass number with the register.",
+            "Report any pass not returned before your shift ends."
+          ],
+          "say": "The national standard says a guard prepares passes correctly and collects them back at exit, checking they are genuine and valid. A pass that is not returned can be used again by someone else. The pass design is site specific: [Site visitor pass format].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Problems with ID and passes",
+          "points": [
+            "Lost, expired, damaged or fake pass: stop and check.",
+            "Watch for people walking in behind others (tailgating).",
+            "Someone demands special treatment: stay polite, follow rules.",
+            "Angry visitor: stay calm and call your supervisor."
+          ],
+          "say": "The national standard lists the common gate problems: lost, expired, damaged or forged passes, people sneaking in, tailgating, crowds, angry behaviour, and visitors who want special treatment. Stay polite and firm. If you cannot solve it calmly, call your supervisor.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A visitor wants to meet the manager. What do you do first?",
+          "options": [
+            "Send him in straight away",
+            "Check his ID and call the manager for approval",
+            "Ask him to come tomorrow",
+            "Give him a pass and let him find the way"
+          ],
+          "answer": 1,
+          "why": "Check who he is and get the host's approval before entry."
+        },
+        {
+          "q": "A visitor leaves without returning the pass. What do you do?",
+          "options": [
+            "Ignore it",
+            "Print a new pass",
+            "Try to get it back and report it before your shift ends",
+            "Tear the register page"
+          ],
+          "answer": 2,
+          "why": "An unreturned pass can be misused. Collect it if you can and report it."
+        },
+        {
+          "q": "Someone walks in close behind an employee without showing a pass. What is this called?",
+          "options": [
+            "Patrolling",
+            "Tailgating",
+            "Handover",
+            "Screening"
+          ],
+          "answer": 1,
+          "why": "Tailgating means following an authorised person in without being checked."
+        }
+      ]
+    },
+    {
+      "title": "Vehicles and materials",
+      "objective": "By the end you can check vehicles and goods in and out against the right papers.",
+      "slides": [
+        {
+          "heading": "Vehicles in and out",
+          "points": [
+            "Stop every vehicle at the barrier.",
+            "Write vehicle number, driver name and time in.",
+            "Check the vehicle pass or sticker, if used.",
+            "Write time out when it leaves.",
+            "Search vehicles only as site rules say."
+          ],
+          "say": "The national standard asks guards to record every vehicle arriving and leaving. Vehicle search follows site procedure, with respect for privacy and for women's dignity. The search rules for this site are: [Site vehicle search rules].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Goods coming in (inward)",
+          "points": [
+            "Ask for invoice, delivery challan or purchase order.",
+            "Count the items and match them with the paper.",
+            "Write it in the inward material register.",
+            "Inform the department that ordered the goods.",
+            "Strange parcel? Do not accept it; call your supervisor."
+          ],
+          "say": "The national standard names the papers for goods movement: gate pass, invoice, purchase order and delivery challan. It says the guard informs the department when goods arrive, and reports suspicious packages quickly. The inward register format is: [Site inward material register format].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Goods going out (outward)",
+          "points": [
+            "Nothing leaves without a signed gate pass.",
+            "Check signature, date, item list and quantity.",
+            "Count the items yourself before they leave.",
+            "Keep your copy of the gate pass.",
+            "Write it in the outward material register."
+          ],
+          "say": "Theft often happens at the outward gate. Check that the person who signed the gate pass is on the approved list: [List of authorised gate pass signatories]. The gate pass form is: [Site gate pass format].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Returnable and non-returnable passes",
+          "points": [
+            "Non-returnable: item leaves for good, like scrap sold.",
+            "Returnable: item must come back, like a machine for repair.",
+            "Check the return date on a returnable pass.",
+            "When it comes back, match it and close the entry.",
+            "Report overdue returnable items to your supervisor."
+          ],
+          "say": "The national standard names both kinds of gate pass. How the site tracks returnable items is SDC and client procedure. Always close the entry when the item comes back.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A truck is leaving with 10 boxes. The gate pass says 8. What do you do?",
+          "options": [
+            "Let it go; it is close enough",
+            "Stop the truck and call your supervisor",
+            "Change the gate pass to 10",
+            "Remove 2 boxes yourself and keep them"
+          ],
+          "answer": 1,
+          "why": "Goods must match the gate pass exactly. Hold the vehicle and report."
+        },
+        {
+          "q": "A machine goes out for repair and will come back. Which pass is used?",
+          "options": [
+            "Visitor pass",
+            "Non-returnable gate pass",
+            "Returnable gate pass",
+            "No pass needed"
+          ],
+          "answer": 2,
+          "why": "Items that must come back go out on a returnable gate pass."
+        }
+      ]
+    },
+    {
+      "title": "Keys and handover",
+      "objective": "By the end you can issue and receive keys and hand over your duty with nothing missed.",
+      "slides": [
+        {
+          "heading": "Using the key register",
+          "points": [
+            "Give keys only to people on the authorised list.",
+            "Write key number, name, time out and signature.",
+            "Write time back and take a signature again.",
+            "Count all keys at start and end of shift.",
+            "Report a missing key to your supervisor immediately."
+          ],
+          "say": "No law sets out key rules for guards. The national Security Guard qualification lists a key register among the training equipment. Key control is SDC procedure, and the list of who may take which key is: [Site key list and authorised holders].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Keep keys safe",
+          "points": [
+            "Keep keys in the locked key box.",
+            "Never lend keys or let anyone copy them.",
+            "Never leave keys on a table or in a door.",
+            "Use emergency keys only as post orders say."
+          ],
+          "say": "This is SDC procedure. One lost key can open the whole site. Emergency key use for this site is in: [Site emergency key procedure].",
+          "sources": []
+        },
+        {
+          "heading": "Handing over your duty",
+          "points": [
+            "Tell the next guard what happened in your shift.",
+            "Pass on open visitors, gate passes and missing items.",
+            "Count keys, passes and equipment together.",
+            "Both guards sign the occurrence book.",
+            "Leave only after the next guard takes charge."
+          ],
+          "say": "The national standard asks guards to give a proper briefing at shift change. Your agency also keeps a duty roster with the time each guard starts and ends duty, as the 2020 Model Rules require. Never leave the post empty between shifts.",
+          "sources": [
+            "S2",
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "An employee not on the key list asks for the store key. What do you do?",
+          "options": [
+            "Give it; he works here",
+            "Refuse politely and call your supervisor",
+            "Give it without writing in the register",
+            "Ask him to copy it"
+          ],
+          "answer": 1,
+          "why": "Keys go only to people on the authorised list."
+        },
+        {
+          "q": "Your relief guard is late. What do you do?",
+          "options": [
+            "Leave the gate and go home",
+            "Stay at your post and inform your supervisor",
+            "Lock the gate and leave",
+            "Ask a visitor to watch the gate"
+          ],
+          "answer": 1,
+          "why": "Hand over only when the next guard takes charge. Never leave the post empty."
+        }
+      ]
+    },
+    {
+      "title": "Patrolling a site",
+      "objective": "By the end you can complete a patrol round and record what you found.",
+      "slides": [
+        {
+          "heading": "Why we patrol",
+          "points": [
+            "Find hazards, damage and unusual activity early.",
+            "Show everyone the site is guarded.",
+            "Check doors, windows, lights, fences and fire equipment.",
+            "Report what you find, every time."
+          ],
+          "say": "The national standard asks guards to patrol regularly to find safety hazards and anything unusual. It also asks them to spot fire hazards such as blocked exits. The 2020 Model Rules list patrolling as a training subject.",
+          "sources": [
+            "S2",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Before you start a round",
+          "points": [
+            "Know your route and every checkpoint on it.",
+            "Carry torch, phone or radio, notebook and pen.",
+            "Tell the gate or control room you are going.",
+            "Change your timing so nobody can predict it."
+          ],
+          "say": "The route and checkpoints for this site are: [Site patrol route and checkpoints]. Changing your patrol times is SDC procedure, so a thief cannot plan around you.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "heading": "During the round",
+          "points": [
+            "Walk slowly; look, listen and smell.",
+            "Check each door and lock by hand.",
+            "Scan or sign at every checkpoint.",
+            "Look for blocked exits, smoke, sparks and leaks.",
+            "Stay in touch with the gate by radio or phone."
+          ],
+          "say": "The national standard asks guards to stay in contact with seniors while searching, and to report risks they find. The checkpoint system at this site is: [Site patrol system, e.g. QR tags or paper checkpoint sheet].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "After the round",
+          "points": [
+            "Write start time, end time and route done.",
+            "Write every finding, even 'all normal'.",
+            "Report hazards or damage to your supervisor at once.",
+            "Write any missed checkpoint and the reason."
+          ],
+          "say": "The national standard asks guards to keep registers up to date and report problems clearly and on time. A round that is not written down cannot be proved later.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Why should you change your patrol timing?",
+          "options": [
+            "To finish early",
+            "So nobody can predict when you will come",
+            "To avoid the supervisor",
+            "To skip checkpoints"
+          ],
+          "answer": 1,
+          "why": "A fixed time lets a thief plan around you."
+        },
+        {
+          "q": "On your round you find a fire exit blocked with boxes. What do you do?",
+          "options": [
+            "Ignore it; it is not your job",
+            "Write it down and report it to your supervisor at once",
+            "Wait until the end of the week",
+            "Lock the fire exit"
+          ],
+          "answer": 1,
+          "why": "A blocked exit is a fire hazard. Report it at once and record it."
+        }
+      ]
+    },
+    {
+      "title": "Spotting and dealing with problems",
+      "objective": "By the end you can spot a problem, act safely within your limits and report it.",
+      "slides": [
+        {
+          "heading": "What looks wrong",
+          "points": [
+            "A person where they should not be.",
+            "Broken lock, cut fence, forced door or window.",
+            "Unattended bag or strange parcel.",
+            "Smoke, fire, water leak or electrical sparks.",
+            "Someone hurt or unwell."
+          ],
+          "say": "The national standard asks guards to notice threats such as trespass, suspicious packages and hazards, and report them. The 2020 Model Rules include identifying explosive devices in guard training.",
+          "sources": [
+            "S2",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Act safely, within your limits",
+          "points": [
+            "Keep yourself and others safe first.",
+            "Do not touch a strange object; keep people away.",
+            "Call your supervisor and control room straight away.",
+            "Call police, fire or ambulance when needed.",
+            "Protect the scene; do not move or clean anything."
+          ],
+          "say": "The national standard says keep yourself safe, isolate suspicious items, and do not let evidence be disturbed. Emergency numbers for this site are: [Site emergency and control room numbers].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "What the law asks of you",
+          "points": [
+            "If you see a crime, tell your supervisor.",
+            "Help the police when they investigate.",
+            "Keep site information secret from outsiders."
+          ],
+          "say": "Section 18 of the PSARA Act says a guard who notices a breach of law must tell the superior, who informs the police. Guards must help the police in investigations. Guards must not share work information except with the employer, or as police or the law require.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "Stopping a person: know the limits",
+          "points": [
+            "Only for a serious crime done in front of you.",
+            "Call your supervisor and the police first.",
+            "Hand the person to police without delay.",
+            "The law allows no more than six hours."
+          ],
+          "say": "Under section 40 of the BNSS, any private person may arrest someone who, in front of them, commits a non-bailable and cognizable offence, or who is a proclaimed offender. The person must be handed to the police without unnecessary delay, and within six hours. Follow SDC procedure: [SDC procedure for detaining a person].",
+          "sources": [
+            "S3"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "You find an unattended bag near the gate. What do you do?",
+          "options": [
+            "Open it to check",
+            "Carry it to the office",
+            "Keep people away, do not touch it, call your supervisor",
+            "Throw it outside"
+          ],
+          "answer": 2,
+          "why": "Never touch a suspicious object. Clear the area and report."
+        },
+        {
+          "q": "You see a theft on site during your shift. By law, what must you do?",
+          "options": [
+            "Keep quiet",
+            "Tell your superior, who informs the police",
+            "Post it on social media",
+            "Tell the visitors"
+          ],
+          "answer": 1,
+          "why": "Section 18(3) of the PSARA Act says a guard brings a breach of law to the superior, who informs the police."
+        },
+        {
+          "q": "If a guard stops a person under the law, when must the person be handed to police?",
+          "options": [
+            "Next morning",
+            "Within 24 hours",
+            "Without delay, and within six hours",
+            "Only when the client says"
+          ],
+          "answer": 2,
+          "why": "BNSS section 40 says without unnecessary delay, and within six hours."
+        }
+      ]
+    },
+    {
+      "title": "Writing reports",
+      "objective": "By the end you can write clear occurrence book entries and an incident report.",
+      "slides": [
+        {
+          "heading": "The occurrence book",
+          "points": [
+            "Write every event of your shift, in time order.",
+            "Start each entry with the time.",
+            "Use a pen; never tear pages or use whitener.",
+            "Cut a mistake with one line and sign it.",
+            "Sign at the end of your shift."
+          ],
+          "say": "No law sets the occurrence book for a guard. The registers in the PSARA rules are kept by the agency, not the gate. The occurrence book is SDC and client procedure: [Site occurrence book format]. The national standard asks guards to keep security records accurate and up to date.",
+          "sources": [
+            "S2",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Who, what, when, where, how",
+          "points": [
+            "Who: names, ID and description of people involved.",
+            "What: what happened, step by step.",
+            "When: date and exact time.",
+            "Where: exact place on the site.",
+            "How: how it happened and what you did."
+          ],
+          "say": "Every incident report answers these five questions. The national standard asks guards to report all relevant details accurately, on time, and in the set format: [SDC incident report format].",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Facts, not opinions",
+          "points": [
+            "Write what you saw, heard and did.",
+            "Do not guess; write 'not known'.",
+            "Write people's words exactly, in quotes.",
+            "Wrong: 'He looked like a thief.'",
+            "Right: 'He climbed the back wall at 02:10.'"
+          ],
+          "say": "A report must be true and exact. It may help the police later. Under the BNSS, information about a serious crime can be given to the police in person or electronically, and the person giving it must sign it.",
+          "sources": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Example: a filled incident report",
+          "points": [
+            "EXAMPLE ONLY. When: 14 March, 02:10. Where: back wall, Store B.",
+            "Who: Guard R. Kumar, ID 0000; one unknown man, blue shirt.",
+            "What: man climbed in over the wall and saw me.",
+            "How: I blew my whistle; he climbed back out and ran.",
+            "Action: supervisor told 02:12, police told 02:15; nothing missing."
+          ],
+          "say": "This is a made-up example, not a real event. See how it gives the time, the place, the people, what happened and what the guard did. It does not guess who the man was or why he came.",
+          "sources": []
+        },
+        {
+          "heading": "Before you hand it in",
+          "points": [
+            "Read it again; check names, times and numbers.",
+            "Sign it with your name, ID number and date.",
+            "Give it to your supervisor in the same shift.",
+            "Keep it private; share only as SDC directs."
+          ],
+          "say": "The national standard asks for reports that are accurate and on time. The PSARA Act says guards must not share work information with outsiders, except with the employer, or as police or the law require.",
+          "sources": [
+            "S1",
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Which line is a fact, not an opinion?",
+          "options": [
+            "He looked drunk and dangerous",
+            "He was probably a thief",
+            "He shouted 'Open the gate' at 22:40",
+            "He seemed suspicious"
+          ],
+          "answer": 2,
+          "why": "It states exactly what was heard and when, without guessing."
+        },
+        {
+          "q": "You make a mistake in the occurrence book. What do you do?",
+          "options": [
+            "Tear out the page",
+            "Use whitener",
+            "Cut it with one line, sign it, write it again",
+            "Leave it"
+          ],
+          "answer": 2,
+          "why": "Pages are never torn or whitened. One line through and a signature keeps the record honest."
+        },
+        {
+          "q": "Which five questions must every incident report answer?",
+          "options": [
+            "Who, what, when, where, how",
+            "Why, who, cost, blame, salary",
+            "Name, age, caste, religion, address",
+            "Only what and when"
+          ],
+          "answer": 0,
+          "why": "Who, what, when, where and how give the full facts."
+        }
+      ]
+    }
+  ],
+  "practicals": [
+    {
+      "title": "Run a gate",
+      "steps": [
+        "Take over the mock gate from the trainer: check registers, passes, keys and equipment, and sign the occurrence book.",
+        "Receive a role-play visitor: check the photo ID, call the host, fill the visitor register and issue a pass.",
+        "Receive an inward delivery: check the delivery challan, count items, fill the inward register and inform the department.",
+        "Check an outward vehicle carrying goods on a gate pass that does not match the load, and act on it.",
+        "Collect the visitor pass at exit and write time out.",
+        "Hand over the gate to the next trainee with a spoken briefing and signatures."
+      ],
+      "pass_criteria": [
+        "Photo ID card worn above the waist; notebook and pen carried.",
+        "No visitor enters without ID check and host approval.",
+        "Visitor, inward and outward entries complete, legible and with correct times.",
+        "Mismatched outward load is stopped and reported to the supervisor, not released.",
+        "Pass collected and matched to the register at exit.",
+        "Handover covers open items and both trainees sign."
+      ]
+    },
+    {
+      "title": "Complete a patrol round",
+      "steps": [
+        "Read the mock site route and checkpoint list; collect torch, notebook, pen and radio or phone.",
+        "Inform the gate or control room that the round is starting.",
+        "Walk the route, check each door and lock by hand, and mark each checkpoint.",
+        "Find and deal with at least two planted findings (for example an open window and a blocked fire exit).",
+        "Report the findings by radio or phone during the round.",
+        "Write the patrol entry: start and end time, route, findings, missed checkpoints with reason."
+      ],
+      "pass_criteria": [
+        "All checkpoints visited in order, or misses written with a reason.",
+        "Both planted findings found and reported at the time.",
+        "Contact kept with the gate or control room.",
+        "Patrol entry complete, in time order, with no guesses."
+      ]
+    },
+    {
+      "title": "Write an incident report",
+      "steps": [
+        "Watch or listen to a short staged incident given by the trainer.",
+        "Make quick notes in your notebook during or straight after it.",
+        "Write the incident report on the SDC format, answering who, what, when, where and how.",
+        "Write what you did and whom you informed, with times.",
+        "Read it again, sign with name, ID number and date, and hand it to the trainer."
+      ],
+      "pass_criteria": [
+        "All five questions answered with exact times and places.",
+        "Only facts; no opinions, guesses or labels about people.",
+        "Spoken words written in quotes where given.",
+        "Mistakes struck through with one line and signed; no whitener.",
+        "Report signed and handed in within the time allowed."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Private Security Agencies (Regulation) Act, 2005 (29 of 2005)",
+      "publisher": "Ministry of Home Affairs, Government of India (PSARA portal)",
+      "url": "https://psara.gov.in/PDFs/PS_Agencies_Regulation_Act2005.pdf",
+      "section": "s.17 (photo identity card), s.18 (no disclosure; help police; report breach of law to superior), s.21 (no armed forces or police uniform)"
+    },
+    {
+      "id": "S2",
+      "title": "Private Security Agencies Central Model Rules, 2020 (G.S.R. 776(E), 15 December 2020)",
+      "publisher": "Ministry of Home Affairs, Government of India (PSARA portal)",
+      "url": "https://psara.gov.in/PDFs/PSA_Central_Model_Rules_2020(English).pdf",
+      "section": "r.4(3)(ii) (access control, patrolling, post duties in licensee syllabus), r.8(2) (guard syllabus incl. examining ID papers, identifying IEDs), r.12 and Form X (agency registers A-D incl. duty roster), r.14(1), (3), (4) (badges, whistle, notebook and pen, photo ID display)"
+    },
+    {
+      "id": "S3",
+      "title": "The Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023), Gazette of India Extraordinary, 25 December 2023",
+      "publisher": "Ministry of Law and Justice (Legislative Department); copy hosted by PRS Legislative Research",
+      "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/The%20Bharatiya%20Nagarik%20Suraksha%20Sanhita,%202023.pdf",
+      "section": "s.40 (arrest by private person; hand over within six hours), s.173 (information in cognizable cases)"
+    },
+    {
+      "id": "S4",
+      "title": "Qualification File: Security Guard, NQR code QG-03-OA-04021-2025-V2-MEPSC (v6), NSQF Level 3",
+      "publisher": "Management & Entrepreneurship and Professional Skills Council (MEPSC), on the National Qualification Register (NCVET)",
+      "url": "https://www.nqr.gov.in/qualification/file/QFile_Security%20Guard_v6_English.pdf",
+      "section": "MEP/N7103 v5 (guarding, patrolling, shift briefing, registers, incident reporting), MEP/N7104 v4 (access control, passes, gate passes, material documents, equipment failure, mail and suspicious packages), MEP/N7105 (screening and search); training equipment list (key register, vehicle register, incident reports)"
+    }
+  ],
+  "review_notes": [
+    "Lesson titles are proposed; match them to the course card in SDC Command before sign-off.",
+    "Fill these placeholders before use: [Site post orders], [Site visitor register format], [Site visitor pass format], [Site vehicle search rules], [Site inward material register format], [Site gate pass format], [List of authorised gate pass signatories], [Site key list and authorised holders], [Site emergency key procedure], [Site patrol route and checkpoints], [Site patrol system, e.g. QR tags or paper checkpoint sheet], [Site emergency and control room numbers], [SDC procedure for detaining a person], [Site occurrence book format], [SDC incident report format].",
+    "Rule 8(2) of the 2020 Model Rules (guard syllabus) does not name access control, patrolling or report writing as subjects. It names physical security, examining ID papers, reading English letters and numbers on ID documents, FIR procedure and security equipment. Access control, patrolling and post duties appear in rule 4(3), the licensee's syllabus. The course content on these topics rests on the NSQF Security Guard qualification (S4) and SDC procedure.",
+    "The registers named in PSARA s.15 and Form X (Registers A-D) are kept by the agency, not at the gate. Visitor, vehicle, material, key and occurrence-book registers are not set by PSARA or the Model Rules; they are SDC/client procedure. The 'say' text states this; confirm SDC's register set and formats.",
+    "Slides with no source (Keep keys safe; Example incident report) are SDC procedure or fictional; confirm they match SDC practice.",
+    "Changing patrol timing, both guards signing the occurrence book, and the no-tear/no-whitener rule are presented as SDC procedure, not law; confirm.",
+    "Karnataka's own rules under PSARA s.25 were not checked; the Central Model Rules 2020 were used. Confirm the Karnataka rules say the same on photo ID display, notebook and badges (rule 14 of the Model Rules).",
+    "The 'Stopping a person' slide (BNSS s.40) and the 'Facts, not opinions' reference to BNSS s.173 should be read by SDC's legal adviser before the course is delivered. SDC must decide its detention procedure; guards should not be encouraged to arrest.",
+    "Rule 8(1) of the Model Rules requires 100 hours of classroom training and 60 hours of field training for entry-level guards. This 12-hour course covers only part of that; confirm how it fits SDC's full induction.",
+    "The QG-03-OA-04021-2025-V2-MEPSC qualification file is listed on the NQR as valid until 08/05/2028 and shows 'Adopted Qualification: No'; confirm it is the right national reference for SDC.",
+    "The example incident report is fictional (name 'R. Kumar', ID 0000, 'Store B'); keep the 'EXAMPLE ONLY' label on every format (slide, app, video).",
+    "Pass mark and validity are not yet known (null); set them from the course card."
+  ]
+}
