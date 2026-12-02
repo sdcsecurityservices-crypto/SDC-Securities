@@ -29,7 +29,7 @@
           "points": [
             "No one may run a security agency without a licence.",
             "SDC holds a PSARA licence: [SDC licence number].",
-            "The licence must be shown at the agency office.",
+            "SDC shows its licence at the agency office.",
             "If unsure, ask your supervisor to show it."
           ],
           "say": "A security agency must have a licence under the PSARA law. SDC has one. Its number is on the board in the office. Learn it, because clients and police may ask.",
