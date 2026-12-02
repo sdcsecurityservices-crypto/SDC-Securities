@@ -1,0 +1,739 @@
+{
+  "code": "karnataka-law",
+  "title": "Karnataka guard basics: role, law and limits",
+  "hours": 7,
+  "pass_mark": 70,
+  "validity_months": 24,
+  "status": "draft-review-required",
+  "summary": "Know what a private guard may and may not do in Karnataka, and what to wear, carry and record.",
+  "lessons": [
+    {
+      "title": "Your role",
+      "objective": "By the end you can say what a private guard is, and what you are not.",
+      "slides": [
+        {
+          "heading": "What is a private security guard?",
+          "points": [
+            "You protect people, property, or both, for a client.",
+            "You work for a licensed private security agency.",
+            "You are not a government servant.",
+            "You are not police. You have no police powers."
+          ],
+          "say": "The law calls you a private security guard. You give security to a person or a property, with or without arms. You are not a public servant and you are not police.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "Your agency must hold a licence",
+          "points": [
+            "No one may run a security agency without a licence.",
+            "SDC holds a PSARA licence: [SDC licence number].",
+            "SDC shows its licence at the agency office.",
+            "If unsure, ask your supervisor to show it."
+          ],
+          "say": "A security agency must have a licence under the PSARA law. SDC has one. Its number is on the board in the office. Learn it, because clients and police may ask.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "Who can be a guard",
+          "points": [
+            "Indian citizen, age 18 to under 65.",
+            "Character and past checked by the agency.",
+            "Must pass the required security training.",
+            "Must meet physical fitness standards.",
+            "No guard with a criminal conviction or misconduct dismissal."
+          ],
+          "say": "The law lists who can work as a guard. You must be 18 or more and under 65. Your character is checked. You must finish training and be fit. A person convicted by a court cannot be a guard.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "heading": "Your job on duty",
+          "points": [
+            "Watch, check and control entry as told.",
+            "Write what happens in your notebook.",
+            "Report any law-breaking to your supervisor.",
+            "Call police for crimes. Do not act as police."
+          ],
+          "say": "Your main job is to watch, check and report. When you see a crime, tell your supervisor and call the police. Write down what you saw. You keep the site safe; police enforce the law.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Who is a private security guard?",
+          "options": [
+            "A police constable",
+            "A government servant",
+            "Any person in a uniform",
+            "A person giving security to people or property for an agency"
+          ],
+          "answer": 3,
+          "why": "PSARA s.2 says a private security guard provides security to a person or property, and is not a public servant."
+        },
+        {
+          "q": "What is the age range to work as a guard?",
+          "options": [
+            "18 to under 65",
+            "16 to 60",
+            "21 to 70",
+            "Any age"
+          ],
+          "answer": 0,
+          "why": "PSARA s.10(1)(b): completed 18 years and not yet 65."
+        },
+        {
+          "q": "You see a theft at your site. What do you do first?",
+          "options": [
+            "Ignore it",
+            "Tell your supervisor and call police",
+            "Beat the thief",
+            "Post it on social media"
+          ],
+          "answer": 1,
+          "why": "PSARA s.18(3): report law-breaking to your superior, who informs police."
+        }
+      ]
+    },
+    {
+      "title": "Rules that govern you",
+      "objective": "By the end you can name the laws that control your work.",
+      "slides": [
+        {
+          "heading": "The main law: PSARA 2005",
+          "points": [
+            "Full name: Private Security Agencies (Regulation) Act, 2005.",
+            "It controls agencies, guards, training, uniform and ID.",
+            "The State Government makes rules under it.",
+            "In Karnataka, police are the Controlling Authority: [confirm]."
+          ],
+          "say": "The law for our work is PSARA, made in 2005. It says who can run an agency, who can be a guard, and what you must wear and carry. Each State makes its own rules under it.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "Rules made under PSARA",
+          "points": [
+            "Central Model Rules 2020 give the standard rules.",
+            "Training: 100 hours class plus 60 hours field.",
+            "Karnataka has its own State rules: [confirm current rules].",
+            "Follow SDC and client rules too."
+          ],
+          "say": "The Central Government made model rules in 2020. They set training, ID card and uniform items. Karnataka has its own rules. Your trainer will tell you which rules apply today.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "heading": "New criminal laws since 1 July 2024",
+          "points": [
+            "IPC is replaced by Bharatiya Nyaya Sanhita (BNS).",
+            "CrPC is replaced by Bharatiya Nagarik Suraksha Sanhita (BNSS).",
+            "Both started on 1 July 2024.",
+            "Old IPC and CrPC section numbers are now wrong."
+          ],
+          "say": "From 1 July 2024, India has new criminal laws. BNS replaced the IPC. BNSS replaced the CrPC. Old section numbers like IPC 96 are no longer used. Use the new numbers.",
+          "sources": [
+            "S5",
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Help the police",
+          "points": [
+            "Help police in any inquiry about your agency.",
+            "If you see a law broken, tell your superior.",
+            "Your superior tells the police.",
+            "Never hide a crime for anyone."
+          ],
+          "say": "The law says guards must help the police in an investigation about the agency's work. If you see a law being broken, tell your superior. The superior will inform the police.",
+          "sources": [
+            "S1"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Which law controls private security agencies and guards?",
+          "options": [
+            "Motor Vehicles Act",
+            "Companies Act",
+            "PSARA 2005",
+            "No law"
+          ],
+          "answer": 2,
+          "why": "The Private Security Agencies (Regulation) Act, 2005 regulates agencies and guards."
+        },
+        {
+          "q": "From 1 July 2024, which law replaced the IPC?",
+          "options": [
+            "BNSS",
+            "PSARA",
+            "Arms Act",
+            "Bharatiya Nyaya Sanhita (BNS)"
+          ],
+          "answer": 3,
+          "why": "BNS came into force on 1 July 2024 in place of the IPC. BNSS replaced the CrPC."
+        }
+      ]
+    },
+    {
+      "title": "Uniform and ID card",
+      "objective": "By the end you can wear the right uniform and show your ID card correctly.",
+      "slides": [
+        {
+          "heading": "Never look like police or army",
+          "points": [
+            "Never wear police, army, navy or air force uniform.",
+            "No badge or mark copied from them.",
+            "Do not use police or army ranks.",
+            "Breaking this is an offence for you and the owner."
+          ],
+          "say": "The law says a guard must not wear police or armed forces uniform, or any dress that looks like it. Do not use their ranks. Both the guard and the agency owner can be punished.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "heading": "What you must wear",
+          "points": [
+            "Arm badge with the agency name.",
+            "Shoulder or chest badge showing your position.",
+            "Whistle on a cord, in your left pocket.",
+            "Laced shoes and a cap or headgear.",
+            "SDC uniform: [SDC uniform colours and items]."
+          ],
+          "say": "The rules list items every guard must wear: arm badge, position badge, whistle with cord in the left pocket, laced shoes and headgear. Clothes must not be too tight or too loose.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "heading": "Your photo ID card",
+          "points": [
+            "The agency gives you a photo ID card.",
+            "It shows photo, name, agency, employee number, position, valid date.",
+            "Wear it on your top clothing, above the waist.",
+            "Show it when an authorised officer asks."
+          ],
+          "say": "SDC gives you a photo ID card. Wear it where people can see it, on your outer clothes above the waist. Show it when the Controlling Authority or its officer asks.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "heading": "Care of your ID and notebook",
+          "points": [
+            "Lost or stolen ID? Tell SDC at once.",
+            "Leaving SDC? Return the ID card.",
+            "Keep your card details up to date.",
+            "Always carry a notebook and pen."
+          ],
+          "say": "If your card is lost or stolen, tell the agency at once. Give it back when you leave. The rules also say every guard must carry a notebook and pen on duty.",
+          "sources": [
+            "S2"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Can a guard wear a police-style uniform or badge?",
+          "options": [
+            "No, it is against the law",
+            "Yes, it looks smart",
+            "Yes, at night only",
+            "Only if the client asks"
+          ],
+          "answer": 0,
+          "why": "PSARA s.21 makes it an offence to wear armed forces or police uniform, or a dress that looks like it."
+        },
+        {
+          "q": "Where must you wear your photo ID card on duty?",
+          "options": [
+            "In your bag",
+            "On your outer clothes, above the waist",
+            "In your shoe",
+            "At home"
+          ],
+          "answer": 1,
+          "why": "Central Model Rules 2020, r.14(4): wear it on the outermost garment above waist level."
+        },
+        {
+          "q": "Which item must every guard carry by rule?",
+          "options": [
+            "A lathi",
+            "A mobile phone",
+            "A notebook and pen",
+            "Handcuffs"
+          ],
+          "answer": 2,
+          "why": "Central Model Rules 2020, r.14(3): every guard carries a notebook and writing instrument."
+        }
+      ]
+    },
+    {
+      "title": "Arrest by a private person",
+      "objective": "By the end you can say when you may hold a person and how to hand them to police.",
+      "slides": [
+        {
+          "heading": "When you may hold someone",
+          "points": [
+            "Only for a serious crime done in front of you.",
+            "Law words: non-bailable and cognizable offence.",
+            "Or a person declared a proclaimed offender.",
+            "Not for small matters. Not on suspicion or rumour.",
+            "When in doubt, do not hold. Call police."
+          ],
+          "say": "BNSS section 40 lets any private person arrest someone who commits a serious crime in front of them, a non-bailable and cognizable offence, or a proclaimed offender. Not for small matters, not on suspicion. If you are not sure, call the police.",
+          "sources": [
+            "S3"
+          ]
+        },
+        {
+          "heading": "Hand over within six hours",
+          "points": [
+            "Hand the person to a police officer quickly.",
+            "No police there? Take them to the nearest police station.",
+            "Never later than six hours after the arrest.",
+            "Do not lock them in a room."
+          ],
+          "say": "After you hold someone, give them to the police without delay, and never later than six hours. If no officer comes, take them to the nearest police station. Keeping a person shut in can be wrongful confinement.",
+          "sources": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "heading": "How to hold safely",
+          "points": [
+            "Tell them clearly they are being held for police.",
+            "If they agree to stay, do not touch them.",
+            "Use only the force truly needed.",
+            "Never beat, tie up or hurt them.",
+            "Woman suspect: call a woman guard and police."
+          ],
+          "say": "An arrest means the person submits, or you hold them. If they agree to stay, do not touch them. Use only the force needed. For a woman, call a woman guard and the police; the law protects a woman from being touched for arrest.",
+          "sources": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "heading": "Write it down",
+          "points": [
+            "Time and place of the incident.",
+            "What you saw with your own eyes.",
+            "Names of witnesses.",
+            "Time police took over, officer name and number."
+          ],
+          "say": "Write in your notebook what you saw, the time, the place and the witnesses. Write when the police took over and the officer's name. Your supervisor will put it in the incident register.",
+          "sources": [
+            "S2"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "When may a private guard arrest a person?",
+          "options": [
+            "When the person looks suspicious",
+            "When the client is angry",
+            "Any time",
+            "When a serious (non-bailable, cognizable) crime is done in front of the guard"
+          ],
+          "answer": 3,
+          "why": "BNSS s.40(1) allows arrest only for a non-bailable and cognizable offence in the person's presence, or a proclaimed offender."
+        },
+        {
+          "q": "Within how many hours must you hand the person to police?",
+          "options": [
+            "6 hours",
+            "24 hours",
+            "48 hours",
+            "Next working day"
+          ],
+          "answer": 0,
+          "why": "BNSS s.40(1): without unnecessary delay, but within six hours."
+        },
+        {
+          "q": "No police officer has come. What do you do?",
+          "options": [
+            "Take the person to the nearest police station",
+            "Keep the person locked overnight",
+            "Let the client decide",
+            "Take their phone and let them go"
+          ],
+          "answer": 0,
+          "why": "BNSS s.40(1): in the absence of a police officer, take the person to the nearest police station."
+        }
+      ]
+    },
+    {
+      "title": "Private defence and force",
+      "objective": "By the end you can say when you may use force to protect, and how much.",
+      "slides": [
+        {
+          "heading": "Your right to defend",
+          "points": [
+            "You may defend your body and others' bodies.",
+            "You may defend property against theft, robbery, mischief, trespass.",
+            "This is called the right of private defence.",
+            "An act done in true private defence is not an offence."
+          ],
+          "say": "Every person, including a guard, has the right of private defence. You may protect yourself and others from attack, and protect property from theft, robbery, damage and trespass. What you do in true private defence is not a crime.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "The limits on force",
+          "points": [
+            "No more harm than is needed to defend.",
+            "If there is time, call police first.",
+            "The right starts when danger is real and near.",
+            "It ends when the danger ends."
+          ],
+          "say": "The right has limits. You must not cause more harm than needed. If there is time to get police help, you must use that instead. The right starts when there is a real fear of danger and stops when the danger stops.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Stop when the danger stops",
+          "points": [
+            "Attacker runs away? Do not chase and beat.",
+            "Attacker is on the ground? Stop.",
+            "Never punish. That is a crime.",
+            "Serious harm only against grave danger, like deadly attack."
+          ],
+          "say": "Once the attacker stops or runs away, your right to use force ends. Beating someone after that is a crime. Causing serious harm is allowed only against very grave danger, such as an attack that may kill or cause grievous hurt.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "Public servants on duty",
+          "points": [
+            "Do not resist police acting on duty in good faith.",
+            "This holds unless you fear death or grievous hurt.",
+            "Ask for ID calmly. Call your supervisor.",
+            "Report any use of force at once."
+          ],
+          "say": "There is no right of private defence against a public servant acting in good faith on duty, unless you reasonably fear death or grievous hurt. Stay calm, call your supervisor, and report every use of force in writing.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "A thief drops the bag and runs away. What may you do?",
+          "options": [
+            "Chase and beat him",
+            "Stop using force, call police, write it down",
+            "Shoot",
+            "Lock him up for a day"
+          ],
+          "answer": 1,
+          "why": "BNS ss.37(2) and 43: no more harm than needed, and the right ends when the danger ends."
+        },
+        {
+          "q": "There is time to call the police. Should you use force first?",
+          "options": [
+            "Yes, always",
+            "Only at night",
+            "No, call the police",
+            "Only if the client agrees"
+          ],
+          "answer": 2,
+          "why": "BNS s.37(1)(c): no right of private defence where there is time to get help from public authorities."
+        }
+      ]
+    },
+    {
+      "title": "Searching people and bags",
+      "objective": "By the end you can check bags only with consent and within site rules.",
+      "slides": [
+        {
+          "heading": "You have no power to search",
+          "points": [
+            "PSARA gives guards no power to search people.",
+            "Police search powers do not belong to you.",
+            "A check is allowed only if the person agrees.",
+            "Follow the client's written search policy: [client policy]."
+          ],
+          "say": "The laws we studied give a private guard no power to search a person. A bag or body check at a gate works only with the person's consent, as a condition of entry set by the client. Follow the written site policy.",
+          "sources": [
+            "S1",
+            "S3"
+          ]
+        },
+        {
+          "heading": "Ask, then check",
+          "points": [
+            "Greet politely. Explain the site rule.",
+            "Ask: May I check your bag?",
+            "Let them open the bag themselves.",
+            "Use the metal detector or scanner if provided."
+          ],
+          "say": "Ask politely and explain the rule. Let the person open their own bag. Use the screening equipment if the site has it. Training for guards includes use of security equipment such as screening devices.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "heading": "Same gender, no touching beyond policy",
+          "points": [
+            "A woman is checked only by a woman guard.",
+            "A man is checked only by a man guard.",
+            "Never ask anyone to remove clothes.",
+            "Never touch beyond what the policy allows."
+          ],
+          "say": "Only a woman guard checks a woman. Never ask anyone to remove clothes, and never touch more than the site policy allows. Touching a woman to outrage her modesty is a serious crime under BNS.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "heading": "If the person says no",
+          "points": [
+            "Do not force. Do not grab the bag.",
+            "Do not block their way out.",
+            "They may be refused entry as per policy.",
+            "Call your supervisor. Write it down."
+          ],
+          "say": "If a person refuses, do not force them and do not stop them leaving. Blocking someone's way can be wrongful restraint under BNS. They may be refused entry. Call your supervisor and record it.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "check": [
+        {
+          "q": "Does the law give a private guard the power to search people?",
+          "options": [
+            "Yes, always",
+            "Yes, at night",
+            "Only men",
+            "No, checks are only with consent under site policy"
+          ],
+          "answer": 3,
+          "why": "PSARA and BNSS give private guards no search power; a gate check rests on consent and client policy."
+        },
+        {
+          "q": "Who checks a woman visitor?",
+          "options": [
+            "A woman guard only",
+            "Any guard",
+            "The supervisor",
+            "The client"
+          ],
+          "answer": 0,
+          "why": "Same-gender checks only, as per site policy; unwanted touching of a woman is an offence under BNS s.74."
+        },
+        {
+          "q": "A visitor refuses a bag check. What do you do?",
+          "options": [
+            "Snatch the bag",
+            "Do not force; refuse entry as per policy; call supervisor",
+            "Lock the gate on him",
+            "Search him anyway"
+          ],
+          "answer": 1,
+          "why": "Force or blocking the way may be wrongful restraint (BNS s.126). Follow policy and report."
+        }
+      ]
+    },
+    {
+      "title": "Confidentiality",
+      "objective": "By the end you can keep work information secret and share it only the right way.",
+      "slides": [
+        {
+          "heading": "Keep work information secret",
+          "points": [
+            "Do not tell anyone what you learn on duty.",
+            "Share only with your employer, or as it directs.",
+            "This applies even after you leave SDC.",
+            "No photos or videos of the site."
+          ],
+          "say": "The law says a guard must not tell anyone what they learn on duty about their work, except their employer, or as the employer directs. This applies to past guards too. Do not post site photos or videos.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "When you must share",
+          "points": [
+            "When police inquire or investigate.",
+            "When a court or legal process requires it.",
+            "When this law requires it.",
+            "Tell your supervisor when you are asked."
+          ],
+          "say": "There are exceptions. You must share information for a police inquiry or investigation, or when a court or legal process requires it. Tell your supervisor whenever you are asked.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "heading": "Everyday secrets on site",
+          "points": [
+            "Do not share codes, keys or shift timings.",
+            "Do not discuss residents, staff or visitors.",
+            "Keep registers and CCTV away from outsiders.",
+            "Follow SDC phone and social media rule: [SDC policy]."
+          ],
+          "say": "Door codes, keys, shift times, visitor details and CCTV are all secret. Do not talk about them outside work or online. Follow SDC's phone and social media rule.",
+          "sources": []
+        }
+      ],
+      "check": [
+        {
+          "q": "A stranger asks when the night shift changes. What do you say?",
+          "options": [
+            "Tell him the time",
+            "Post it online",
+            "Politely refuse and inform your supervisor",
+            "Tell him if he is friendly"
+          ],
+          "answer": 2,
+          "why": "PSARA s.18(1): do not divulge work information except to the employer or as it directs."
+        },
+        {
+          "q": "When must you share work information?",
+          "options": [
+            "When a friend asks",
+            "Never",
+            "When a journalist asks",
+            "When a police investigation or court requires it"
+          ],
+          "answer": 3,
+          "why": "PSARA s.18(1) allows disclosure for police inquiry or investigation, or as required by law."
+        }
+      ]
+    }
+  ],
+  "practicals": [
+    {
+      "title": "Uniform and ID inspection",
+      "steps": [
+        "Report for duty in full SDC uniform: [SDC uniform list].",
+        "Show arm badge, position badge, whistle on cord in left pocket, laced shoes and headgear.",
+        "Wear the photo ID card on the outer garment above the waist.",
+        "Show notebook and pen.",
+        "Trainer asks: 'Show your ID card.' Produce it politely.",
+        "Name one item that would make your uniform look like police, and say why it is not allowed."
+      ],
+      "pass_criteria": [
+        "All Model Rules r.14 items present and worn correctly.",
+        "ID card visible above waist and details readable.",
+        "Notebook and pen carried.",
+        "Correctly explains the PSARA s.21 rule on police and army uniforms."
+      ]
+    },
+    {
+      "title": "Holding a person and handing over to police",
+      "steps": [
+        "Trainer plays out a scene: a person breaks a window and grabs a laptop in front of you.",
+        "Decide aloud: may I hold this person? Say why.",
+        "Tell the person calmly they are being held for the police.",
+        "Call your supervisor and the police (role-play).",
+        "Hand over to the 'police officer'; note the time and officer's name.",
+        "Write a short incident note: time, place, what you saw, witnesses, handover."
+      ],
+      "pass_criteria": [
+        "States the BNSS s.40 conditions correctly.",
+        "Uses no more force than needed; no hitting, tying or locking up.",
+        "Hands over and says the six-hour limit.",
+        "Incident note has time, place, facts, witnesses and handover details."
+      ]
+    },
+    {
+      "title": "Consent bag check and refusal",
+      "steps": [
+        "Trainer plays a visitor at a gate with a bag.",
+        "Greet, explain the site rule, and ask for consent.",
+        "Let the visitor open the bag; check without touching beyond policy.",
+        "Second round: the visitor refuses.",
+        "Do not force or block; refuse entry as per policy; call the supervisor.",
+        "Record the refusal in the notebook."
+      ],
+      "pass_criteria": [
+        "Asks for consent before any check.",
+        "Same-gender rule followed (trainer role-plays the right guard).",
+        "No forcing, grabbing or blocking the way on refusal.",
+        "Refusal recorded and supervisor informed."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Private Security Agencies (Regulation) Act, 2005 (29 of 2005)",
+      "publisher": "Government of India (Gazette text as enacted; hosted by PRS Legislative Research; official record at India Code https://www.indiacode.nic.in/handle/123456789/2024)",
+      "url": "https://prsindia.org/files/bills_acts/acts_parliament/2005/the-private-security-agencies-(regulation)-act-2005.pdf",
+      "section": "s.2(f),(g),(h); s.4; s.10(1),(2); s.12; s.17; s.18(1)-(3); s.21; s.25"
+    },
+    {
+      "id": "S2",
+      "title": "Private Security Agencies Central Model Rules, 2020 (G.S.R. 776(E), 15 December 2020)",
+      "publisher": "Ministry of Home Affairs, Government of India (PSARA portal)",
+      "url": "https://psara.gov.in/PDFs/PSA_Central_Model_Rules_2020(English).pdf",
+      "section": "r.8(1), r.8(2)(a),(m),(p), r.8(8); r.9(1); r.13; r.14(1)-(4)"
+    },
+    {
+      "id": "S3",
+      "title": "Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023) - Handbook, Delhi Police Academy (Jan 2024), reproducing the Act text",
+      "publisher": "Delhi Police (Government of NCT of Delhi); official text at India Code https://indiacode.nic.in/bitstream/123456789/20099/3/A2023-46.pdf",
+      "url": "https://training.delhipolice.gov.in/PDF/PublicData/NOTICE_20240614145643825.pdf",
+      "section": "s.40(1)-(3); s.43(1), proviso, (2), (4)"
+    },
+    {
+      "id": "S4",
+      "title": "Handbook on the Bharatiya Nyaya Sanhita, 2023 (45 of 2023), reproducing the Act text",
+      "publisher": "Bureau of Police Research & Development, Ministry of Home Affairs (hosted by Home Dept, Govt of West Bengal); official text at India Code",
+      "url": "https://home.wb.gov.in/public/assets/frontend/pdf/bns_book_after_correction.pdf",
+      "section": "ss.34, 35, 37(1)(a)-(c), 37(2), 38, 39, 40, 43, 74, 126, 127"
+    },
+    {
+      "id": "S5",
+      "title": "MHA notifications S.O. 848(E) (BNSS) and S.O. 850(E) (BNS), 23 February 2024, appointing 1 July 2024 as commencement date",
+      "publisher": "Ministry of Home Affairs, Gazette of India (reproduced in Rajasthan State Judicial Academy reference material, May 2024)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec02907edb0aa6986220dbffb79a7885/uploads/2024/05/2024052146.pdf",
+      "section": "BNSS s.1(3); BNS s.1(2)"
+    },
+    {
+      "id": "S6",
+      "title": "MHA notification S.O. 2180(E), 30 April 2026: Jan Vishwas (Amendment of Provisions) Act, 2026 provisions on PSARA in force from 15 May 2026",
+      "publisher": "Ministry of Home Affairs, Gazette of India Extraordinary No. 2098, 2 May 2026 (PSARA portal)",
+      "url": "https://psara.gov.in/PDFs/Gazettenotificationdated02.05.2026(2)-1.pdf",
+      "section": "Schedule serial no. 59 (PSARA)"
+    }
+  ],
+  "review_notes": [
+    "PSARA AMENDED 15 MAY 2026: the Jan Vishwas (Amendment of Provisions) Act, 2026 changed PSARA from 15 May 2026 (S6). The amended text was NOT opened (India Code and MHA blocked automated access). PSARA was checked against the 2005 enacted text only. Penalty amounts and prison terms in ss.20-21 are therefore deliberately left out; the uniform slide says only that it is an offence. A trainer must open the current India Code text (updated to 15 May 2026) and confirm ss.20 and 21 before sign-off, and change the Lesson 3 slide 1 wording if s.21 was decriminalised.",
+    "KARNATAKA RULES NOT VERIFIED: no official Karnataka copy could be opened. Secondary sources mention the Karnataka Private Security Agencies Rules, 2008 and a draft Karnataka Private Security Agencies Rules, 2022 (21 Nov 2022), but whether the 2022 rules were finally notified is unconfirmed. The course uses the Central Model Rules 2020 (S2) for training, ID card and uniform items. Confirm from the Karnataka Gazette / Home Department which rules apply, and whether they differ on ID card form, uniform items or training hours.",
+    "KARNATAKA COMMON UNIFORM: a press report said Karnataka police proposed a common uniform for private guards. Not verified in any official order. Confirm whether any Karnataka uniform order exists.",
+    "CONTROLLING AUTHORITY: Lesson 2 slide 1 has '[confirm]' for who the Controlling Authority is in Karnataka. Not verified; fill in from the Karnataka notification.",
+    "TRAINING HOURS: S2 r.8(1) requires entry-level training of 100 hours classroom plus 60 hours field over at least 20 working days (condensed 40+16 hours for ex-servicemen/ex-police). This 7-hour course is one module of that, not the full training. Confirm the Karnataka syllabus.",
+    "SEARCHING: no primary source was found that expressly says a private guard has no power to search. The lesson states that PSARA and the BNSS sections read give a guard no search power (true of what was read: PSARA has no search provision). Consent, same-gender checks, no strip search and no touching beyond policy are stated as SDC/site policy, not as statute. Have a lawyer confirm the wording. BNSS search provisions for police (e.g. search of a woman by a woman) were not opened and are not cited.",
+    "WOMAN SUSPECT: BNSS s.43(1) proviso (no touching a woman for arrest) speaks of a police officer. The advice to private guards (call a woman guard and police, do not touch) is SDC good practice built on that rule, not a direct legal duty. Confirm wording.",
+    "BNSS s.43(2) says a person making an arrest may use 'all means necessary' if the person resists. The course deliberately teaches minimum force and calling police instead. Trainer to confirm this stricter SDC stance.",
+    "SOURCE HOSTING: India Code PDFs (PSARA, BNSS, BNS) returned HTTP 403 to automated fetch. Texts were read from: PRS-hosted PSARA 2005 enacted text, Delhi Police Academy BNSS handbook, BPR&D (MHA) BNS handbook hosted by WB Home Dept, and Rajasthan State Judicial Academy material reproducing the commencement notifications. Cross-check each cited section against India Code before printing.",
+    "PLACEHOLDERS TO FILL: [SDC licence number] (Lesson 1 slide 2); [SDC uniform colours and items] (Lesson 3 slide 2, Practical 1); [client policy] for searches (Lesson 6 slide 1); [SDC policy] on phone and social media (Lesson 7 slide 3); [confirm] Controlling Authority (Lesson 2 slide 1); [confirm current rules] Karnataka rules (Lesson 2 slide 2).",
+    "Lesson 7 slide 3 (everyday site secrets) has no legal source; it is SDC practice that applies PSARA s.18 to daily work.",
+    "Lesson 1 slide 4 'write what happens in your notebook' relies on r.14(3) (carry notebook and pen); keeping an incident register is SDC practice, not a cited rule.",
+    "Model Rules r.8(2)(m) still says 'Indian Penal Code'; the course teaches BNS since IPC was replaced on 1 July 2024."
+  ]
+}

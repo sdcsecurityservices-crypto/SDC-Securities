@@ -1,7 +1,8 @@
 import {supabase,configured} from '@/lib/supabase/server';
 import {ZodError} from 'zod';
 export function json(data:unknown,status=200){return Response.json(data,{status,headers:{'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}})}
-export function sameOrigin(req:Request){const origin=req.headers.get('origin');return !!origin&&origin===(process.env.APP_URL||new URL(req.url).origin)}
+/** Preview deployments also accept their own deployment URL, since APP_URL names one fixed address. Production is unchanged. */
+export function sameOrigin(req:Request){const origin=req.headers.get('origin');if(!origin)return false;if(origin===(process.env.APP_URL||new URL(req.url).origin))return true;return process.env.VERCEL_ENV==='preview'&&!!process.env.VERCEL_URL&&origin===`https://${process.env.VERCEL_URL}`}
 export async function identity(){if(!configured())return {error:json({error:'The workspace is awaiting its Supabase connection.',code:'NOT_CONFIGURED'},503)};const db=await supabase();const {data:{user},error}=await db.auth.getUser();if(error||!user)return {error:json({error:'Sign in to continue.'},401)};return {db,user};}
 export function databaseError(error:{code?:string;message:string}){
  if(error.code==='PGRST116')return json({error:'Record not found.'},404);

@@ -27,7 +27,7 @@ export async function GET(req: Request) {
         0,
         12,
       ).toLocaleDateString("en-CA");
-    const [summary, analytics, findings, incidents, invoices, notifications] =
+    const [summary, analytics, findings, incidents, roster, guards, courses, notifications] =
       await Promise.all([
         a.db.rpc("command_summary", { p_tenant: tenant }),
         a.db.rpc("service_analytics", {
@@ -55,13 +55,20 @@ export async function GET(req: Request) {
           .is("deleted_at", null)
           .order("occurred_at", { ascending: false })
           .limit(25),
+        a.db.rpc("roster_board", {
+          p_tenant: tenant,
+          p_site: null,
+          p_from: today,
+          p_days: 1,
+        }),
+        a.db.rpc("client_guard_training", { p_tenant: tenant }),
         a.db
-          .from("billing_summary")
-          .select("id,number,month,status,total_paise,balance_paise,due_on")
+          .from("training_courses")
+          .select("id,title,duration_hours,field_hours")
           .eq("tenant_id", tenant)
-          .eq("status", "issued")
-          .order("month", { ascending: false })
-          .limit(12),
+          .is("deleted_at", null)
+          .order("title")
+          .limit(100),
         a.db
           .from("workforce_notifications")
           .select("id,title,body,href,created_at,read_at")
@@ -74,7 +81,9 @@ export async function GET(req: Request) {
       analytics,
       findings,
       incidents,
-      invoices,
+      roster,
+      guards,
+      courses,
       notifications,
     ])
       if (result.error) return databaseError(result.error);
@@ -83,7 +92,18 @@ export async function GET(req: Request) {
       analytics: analytics.data,
       findings: findings.data,
       incidents: incidents.data,
-      invoices: invoices.data,
+      // Only what the portal shows: no employee record fields beyond the roster name.
+      roster: (roster.data || []).map((r: Record<string, unknown>) => ({
+        id: r.id,
+        site_name: r.site_name,
+        post_name: r.post_name,
+        shift_name: r.shift_name,
+        full_name: r.full_name,
+        starts_at: r.starts_at,
+        attendance: r.attendance,
+      })),
+      guards: guards.data,
+      courses: courses.data,
       notifications: notifications.data,
     });
   } catch {

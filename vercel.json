@@ -15,7 +15,7 @@
       "permanent": false
     },
     {
-      "source": "/:p(command|login|activate|analytics|attendance|business|cctv|client-portal|control|deployment|employees|operations|settings|verify|verify-training|workspace|recruitment|training)/:rest*",
+      "source": "/:p(command|login|activate|analytics|attendance|business|cctv|client-portal|control|deployment|employees|operations|settings|verify|verify-training|workspace|recruitment|training|enquiries)/:rest*",
       "has": [
         {
           "type": "host",
@@ -26,7 +26,7 @@
       "permanent": false
     },
     {
-      "source": "/:p(command|login|activate|analytics|attendance|business|cctv|client-portal|control|deployment|employees|operations|settings|verify|verify-training|workspace|recruitment|training)",
+      "source": "/:p(command|login|activate|analytics|attendance|business|cctv|client-portal|control|deployment|employees|operations|settings|verify|verify-training|workspace|recruitment|training|enquiries)",
       "has": [
         {
           "type": "host",

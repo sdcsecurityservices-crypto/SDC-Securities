@@ -1,0 +1,23 @@
+/* Additions for the site survey form (components/v2/enquiry-form.tsx). */
+.v2-form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.v2-form-note--error {
+  border-left-color: #b4232a;
+  background: #fbeeee;
+}
+.v2-form-note--error p {
+  margin: 0 0 8px;
+}
+.v2-form-note--error p:last-child {
+  margin-bottom: 0;
+}
+.v2-form-fallback {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

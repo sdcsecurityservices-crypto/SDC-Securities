@@ -7,7 +7,10 @@ import {
   Download,
   Search,
   ArrowRight,
+  PlayCircle,
 } from "lucide-react";
+import Link from "next/link";
+import { materialSlugFor } from "@/lib/training/materials";
 import {
   Dialog,
   DialogContent,
@@ -211,6 +214,7 @@ export default function Training() {
     <OperationsShell
       title="Training academy"
       subtitle="Build capability. Verify readiness. Put qualified people on every post."
+      clientSubtitle="What your guards are trained in, and the certificates they hold."
     >
       <Academy />
     </OperationsShell>
@@ -363,7 +367,12 @@ function Academy() {
       setBusy(false);
     }
   };
-  const tabs = [
+  const viewer = m.role === "client_user";
+  const tabs = viewer ? [
+    ["courses", "Course catalogue"],
+    ["guards", "Guards at your sites"],
+    ["sessions", "Batches & sessions"],
+  ] : [
     ["courses", "Course catalogue"],
     ["sessions", "Batches & sessions"],
     ["enrollments", "Attendance & assessments"],
@@ -456,11 +465,17 @@ function Academy() {
               </small>
               <p>
                 {c.syllabus ||
-                  "Add syllabus and practical evaluation criteria before review."}
+                  (m.role === "client_user"
+                    ? "Course details are being prepared."
+                    : "Add syllabus and practical evaluation criteria before review.")}
               </p>
               <div>
                 <span className={`ops-badge ${c.reviewed ? "good" : "warn"}`}>
-                  {c.reviewed ? "Reviewed" : "Review required"}
+                  {c.reviewed
+                    ? "Reviewed"
+                    : m.role === "client_user"
+                      ? "In preparation"
+                      : "Review required"}
                 </span>
               </div>
               <footer>
@@ -470,6 +485,14 @@ function Academy() {
                     ? `${c.validity_months} months validity`
                     : "No expiry"}
                 </small>
+                {materialSlugFor(c.title) && (
+                  <Link
+                    className="ops-button"
+                    href={`/training/materials/${materialSlugFor(c.title)}`}
+                  >
+                    <PlayCircle size={15} /> Course materials
+                  </Link>
+                )}
                 {trainer && (
                   <button
                     className="ops-button secondary"
@@ -481,6 +504,42 @@ function Academy() {
               </footer>
             </article>
           ))}
+        </div>
+      ) : tab === "guards" ? (
+        <div className="ops-table-wrap">
+          <table className="ops-table">
+            <thead>
+              <tr>
+                <th>Guard</th>
+                <th>Site</th>
+                <th>Valid certificates</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((g) => (
+                <tr key={g.id + g.site_id}>
+                  <td>
+                    <strong>{g.full_name}</strong>
+                    <br />
+                    <small>{g.employee_code}</small>
+                  </td>
+                  <td>{g.site_name}</td>
+                  <td>
+                    {(g.certificates || []).map((c: Row) => (
+                      <span key={c.title} className="ops-badge good" style={{ margin: "0 6px 6px 0" }}>
+                        {c.title}
+                        {c.expires_on ? ` · until ${dateLabel(c.expires_on)}` : ""}
+                      </span>
+                    ))}
+                    {!g.certificates?.length && <small>None recorded yet</small>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {!rows.length && (
+            <p className="ops-empty">Guards appear here once a roster is published for your sites.</p>
+          )}
         </div>
       ) : tab === "matrix" ? (
         <>

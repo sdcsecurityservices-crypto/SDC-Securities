@@ -2,6 +2,7 @@ import "@/app/v2/v2.css";
 import { SiteHeader } from "./header";
 import { SiteFooter } from "./footer";
 import { Motion } from "./motion";
+import { LeadTracking } from "./lead-tracking";
 
 /** The public website's frame: header, footer and motion (fonts load in the root layout). Used by the
  *  website pages and by the careers pages, so both look like one site. */
@@ -22,6 +23,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       </main>
       <SiteFooter />
       <Motion />
+      <LeadTracking />
     </div>
   );
 }

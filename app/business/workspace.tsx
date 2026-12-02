@@ -7,6 +7,7 @@ import {
   request,
   dateLabel,
 } from "@/components/operations/shell";
+import { InvoiceFiles } from "@/components/operations/invoice-files";
 import { businessForms } from "@/lib/business/resources";
 import {
   Dialog,
@@ -27,16 +28,22 @@ export default function Business() {
     <OperationsShell
       title="Finance & compliance"
       subtitle="Turn approved work into accountable billing. Keep obligations on track."
+      clientSubtitle="Invoices SDC has uploaded for your organisation."
     >
-      <Workspace />
+      <Finance />
     </OperationsShell>
   );
+}
+// Client users see uploaded invoice files only, never generated figures.
+function Finance() {
+  const m = useWorkspace();
+  return m.role === "client_user" ? <InvoiceFiles /> : <Workspace />;
 }
 function Workspace() {
   const m = useWorkspace(),
     t = m.tenant_id,
     hr = ["admin", "hr_payroll"].includes(m.role);
-  const [tab, setTab] = useState("invoices"),
+  const [tab, setTab] = useState("invoice_files"),
     [rows, setRows] = useState<Row[]>([]),
     [contracts, setContracts] = useState<Row[]>([]),
     [grades, setGrades] = useState<Row[]>([]),
@@ -50,6 +57,7 @@ function Workspace() {
     [total, setTotal] = useState(0),
     [receipts, setReceipts] = useState<Row[]>([]);
   const load = useCallback(async () => {
+    if (tab === "invoice_files") return;
     try {
       const d = await request(
         `/api/business/${tab}?tenant=${t}&offset=${offset}`,
@@ -171,12 +179,13 @@ function Workspace() {
   };
   const available = hr
     ? [
-        ["invoices", "Client invoices"],
+        ["invoice_files", "Invoices for clients"],
+        ["invoices", "Billing (internal)"],
         ["compliance", "Compliance calendar"],
         ["recruitment", "Recruitment pipeline"],
       ]
     : [
-        ["invoices", "Client invoices"],
+        ["invoice_files", "Invoices for clients"],
         ...(m.role !== "client_user"
           ? [["compliance", "Compliance calendar"]]
           : []),
@@ -237,6 +246,7 @@ function Workspace() {
             key={k}
             aria-selected={tab === k}
             onClick={() => {
+              setRows([]);
               setTab(k);
               setOffset(0);
             }}
@@ -259,7 +269,7 @@ function Workspace() {
         <h2 style={{ fontSize: 24, fontWeight: 600 }}>
           {available.find((x) => x[0] === tab)?.[1]}
         </h2>
-        {hr && (
+        {hr && tab !== "invoice_files" && (
           <button className="ops-button" onClick={() => open()}>
             <Plus size={17} />
             {tab === "invoices"
@@ -268,7 +278,9 @@ function Workspace() {
           </button>
         )}
       </div>
-      {tab === "invoices" ? (
+      {tab === "invoice_files" ? (
+        <InvoiceFiles />
+      ) : tab === "invoices" ? (
         <>
           <div className="ops-stats">
             <div className="ops-stat">
@@ -434,10 +446,10 @@ function Workspace() {
           ))}
         </div>
       )}
-      {!rows.length && (
+      {tab !== "invoice_files" && !rows.length && (
         <div className="ops-empty">No records available in this view.</div>
       )}
-      <div className="ops-toolbar">
+      {tab !== "invoice_files" && <div className="ops-toolbar">
         <button
           className="ops-button secondary"
           disabled={!offset}
@@ -453,7 +465,7 @@ function Workspace() {
         >
           Next
         </button>
-      </div>
+      </div>}
       <Dialog open={!!edit} onOpenChange={(v) => !v && setEdit(null)}>
         <DialogContent style={{ maxWidth: 720 }}>
           <DialogHeader>

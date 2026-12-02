@@ -56,13 +56,16 @@ const initials = (name: string) =>
     .map((p) => p[0]!.toUpperCase())
     .join("") || "SD";
 export function OperationsShell({
-  title,
-  subtitle,
+  title: baseTitle,
+  subtitle: baseSubtitle,
+  clientSubtitle,
   actions,
   children,
 }: {
   title: string;
   subtitle: string;
+  /** Wording for client users, where the staff subtitle does not apply. */
+  clientSubtitle?: string;
   actions?: ReactNode;
   children: ReactNode;
 }) {
@@ -102,6 +105,9 @@ export function OperationsShell({
   const current = navItems.find(
     (n) => pathname === n.href || pathname.startsWith(n.href + "/"),
   );
+  // A role with its own menu label sees that label as the page title too.
+  const title = current?.labels?.[member?.role as keyof typeof current.labels] ?? baseTitle,
+    subtitle = (member?.role === "client_user" && clientSubtitle) || baseSubtitle;
   // Screens hidden from a role send that person to their own home screen.
   // Presentation only: every API still enforces the caller's role.
   const denied = !!member && !!current && !nav.some((n) => n.href === current.href);

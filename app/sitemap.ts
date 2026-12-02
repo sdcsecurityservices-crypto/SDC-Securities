@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
-import { BASE, services } from "@/components/v2/data";
+import { BASE, industries, services } from "@/components/v2/data";
 
 // The public pages of the website, at the public web address.
 const pages: [path: string, freq: "weekly" | "monthly" | "yearly", priority: number][] = [
@@ -8,6 +8,8 @@ const pages: [path: string, freq: "weekly" | "monthly" | "yearly", priority: num
   [`${BASE}/services`, "monthly", 0.9],
   ...services.map((s) => [`${BASE}/services/${s.slug}`, "monthly", 0.8] as [string, "monthly", number]),
   [`${BASE}/industries`, "monthly", 0.8],
+  ...industries.map((i) => [`${BASE}/industries/${i.slug}`, "monthly", 0.8] as [string, "monthly", number]),
+  [`${BASE}/lady-guards`, "monthly", 0.8],
   [`${BASE}/clients`, "monthly", 0.8],
   [`${BASE}/about`, "monthly", 0.8],
   [`${BASE}/technology`, "monthly", 0.7],
