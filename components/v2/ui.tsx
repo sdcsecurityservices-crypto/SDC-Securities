@@ -532,7 +532,7 @@ export function IndustryCard({ industry, index }: { industry: Industry; index: n
   const Icon = industryIcons[industry.icon];
   return (
     <li className="v2-ind-card">
-      <a href={`${BASE}/industries#${industry.slug}`}>
+      <a href={`${BASE}/industries/${industry.slug}`}>
         <span className="v2-ind-index v2-mono-cap" aria-hidden="true">
           {String(index + 1).padStart(2, "0")} / 05
         </span>

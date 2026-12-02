@@ -33,6 +33,10 @@ export async function GET(req: Request, { params }: Context) {
       });
       return error ? databaseError(error) : json(data);
     }
+    if (resource === "guards") {
+      const { data, error } = await db.rpc("client_guard_training", { p_tenant: tenant });
+      return error ? databaseError(error) : json({ rows: data });
+    }
     if (resource === "people" || resource === "trainers") {
       const { data, error } = await db.rpc(
         resource === "people" ? "training_people" : "training_trainers",

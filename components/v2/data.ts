@@ -641,8 +641,8 @@ export const nav: { label: string; href?: string; kind?: "mega" | "list"; childr
     label: "Industries",
     kind: "mega",
     children: [
-      ...industries.map((i) => ({ label: i.name, href: `${BASE}/industries#${i.slug}`, note: i.line })),
-      { label: "Women’s safety", href: `${BASE}/industries#womens-safety`, note: "Women’s posts, guarded by women" },
+      ...industries.map((i) => ({ label: i.name, href: `${BASE}/industries/${i.slug}`, note: i.line })),
+      { label: "Lady guards", href: `${BASE}/lady-guards`, note: "Women’s posts, guarded by women" },
       { label: "All industries", href: `${BASE}/industries`, note: "Different sites, one standard" },
     ],
   },

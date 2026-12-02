@@ -43,6 +43,7 @@ export default function Planner() {
     <OperationsShell
       title="Deployment planner"
       subtitle="The right person. The right post. A complete view of every shift."
+      clientSubtitle="Who is on duty at your sites, post by post and shift by shift."
     >
       <Board />
     </OperationsShell>
@@ -158,6 +159,11 @@ function Board() {
         if (active) {
           setPosts(all);
           setRequirements(reqs);
+          // Viewers start on a shift this site actually uses.
+          if (!editable && reqs.length)
+            setShift((s) =>
+              reqs.some((r) => r.shift_id === s) ? s : reqs[0].shift_id,
+            );
         }
       } catch (e) {
         if (active) setError((e as Error).message);
@@ -167,7 +173,7 @@ function Board() {
     return () => {
       active = false;
     };
-  }, [site, tenant]);
+  }, [site, tenant, editable]);
   useEffect(() => {
     if (!selected || !editable) return;
     let current = true;
@@ -206,6 +212,25 @@ function Board() {
       0,
     ),
     visible = assignments.filter((a) => a.shift_id === shift),
+    // Count each uncovered position; spare duties elsewhere do not cancel a gap.
+    gaps = posts.reduce(
+      (n, p) =>
+        n +
+        dates.reduce(
+          (s, d) =>
+            s +
+            Array.from({ length: required(p, d) }).filter(
+              (_, i) =>
+                !visible.some(
+                  (a) => a.post_id === p.id && a.work_date === d && a.slot === i + 1,
+                ),
+            ).length,
+          0,
+        ),
+      0,
+    ),
+    usedShifts = shifts.filter((s) => requirements.some((r) => r.shift_id === s.id)),
+    shownShifts = editable || !usedShifts.length ? shifts : usedShifts,
     present = visible.filter(
       (a) => a.attendance === "present" || a.attendance === "late",
     ).length;
@@ -362,8 +387,8 @@ function Board() {
           <span>Required shift positions</span>
         </div>
         <div className="ops-stat">
-          <strong>{visible.length}</strong>
-          <span>Rostered personnel</span>
+          <strong>{slots - gaps}</strong>
+          <span>{editable ? "Positions filled" : "Positions covered"}</span>
         </div>
         <div className="ops-stat">
           <strong>{present}</strong>
@@ -371,16 +396,16 @@ function Board() {
         </div>
         <div className="ops-stat">
           <strong
-            style={{ color: slots > visible.length ? "#a34024" : undefined }}
+            style={{ color: gaps ? "#a34024" : undefined }}
           >
-            {Math.max(0, slots - visible.length)}
+            {gaps}
           </strong>
           <span>Open deployment gaps</span>
         </div>
       </div>
       <div className="ops-toolbar">
         <div className="ops-tabs" style={{ margin: 0 }}>
-          {shifts.map((s) => (
+          {shownShifts.map((s) => (
             <button
               key={s.id}
               aria-selected={s.id === shift}
@@ -493,13 +518,13 @@ function Board() {
                             <span>
                               {a ? (
                                 <>
-                                  <GripVertical size={13} />
+                                  {editable && <GripVertical size={13} />}
                                   {a.full_name}
                                 </>
                               ) : (
                                 <>
-                                  <Plus size={16} />
-                                  Assign guard
+                                  {editable && <Plus size={16} />}
+                                  {editable ? "Assign guard" : "Not covered"}
                                 </>
                               )}
                             </span>
@@ -510,7 +535,7 @@ function Board() {
                                   : a.status === "draft"
                                     ? "Draft · not published"
                                     : "Awaiting acknowledgement"
-                                : `Position ${i + 1} · uncovered`}
+                                : `Position ${i + 1}${editable ? " · uncovered" : ""}`}
                             </small>
                             {a?.attendance && <small>{a.attendance}</small>}
                           </button>
@@ -530,7 +555,7 @@ function Board() {
         <div className="ops-empty">
           {m.role === "employee"
             ? "Your published duties are listed below."
-            : "Select a site with configured posts and staffing requirements."}
+            : "No posts are set up at this site yet."}
         </div>
       )}
       {m.role === "employee" && (
@@ -559,8 +584,9 @@ function Board() {
       <div className="ops-card" style={{ marginTop: 24 }}>
         <h3>14-day coverage forecast</h3>
         <p>
-          Published coverage with forward checks for leave, training,
-          certificate expiry and working-hour limits.
+          {editable
+            ? "Published coverage with forward checks for leave, training, certificate expiry and working-hour limits."
+            : "Positions required each day and how many are on the published roster."}
         </p>
         <div className="ops-table-wrap">
           <table className="ops-table">
@@ -569,8 +595,8 @@ function Board() {
                 <th>Date</th>
                 <th>Required</th>
                 <th>Published</th>
-                <th>At risk</th>
-                <th>Expected shortfall</th>
+                {editable && <th>At risk</th>}
+                <th>{editable ? "Expected shortfall" : "Not covered"}</th>
               </tr>
             </thead>
             <tbody>
@@ -579,16 +605,16 @@ function Board() {
                   <td>{dateLabel(f.date)}</td>
                   <td>{f.required}</td>
                   <td>{f.rostered}</td>
-                  <td>{f.at_risk}</td>
+                  {editable && <td>{f.at_risk}</td>}
                   <td>
                     <span
-                      className={`ops-badge ${Number(f.required) - Number(f.rostered) + Number(f.at_risk) > 0 ? "warn" : "good"}`}
+                      className={`ops-badge ${Number(f.required) - Number(f.rostered) + (editable ? Number(f.at_risk) : 0) > 0 ? "warn" : "good"}`}
                     >
                       {Math.max(
                         0,
                         Number(f.required) -
                           Number(f.rostered) +
-                          Number(f.at_risk),
+                          (editable ? Number(f.at_risk) : 0),
                       )}
                     </span>
                   </td>
@@ -601,8 +627,9 @@ function Board() {
       <div className="ops-card" style={{ marginTop: 24 }}>
         <h3>Publication history</h3>
         <p>
-          Draft changes stay visible to planners. Publish the week to release
-          assignments to employees. Open gaps remain visible.
+          {editable
+            ? "Draft changes stay visible to planners. Publish the week to release assignments to employees. Open gaps remain visible."
+            : "Each time SDC publishes or revises the roster, it is listed here."}
         </p>
         {history.slice(0, 5).map((h) => (
           <p key={h.id}>

@@ -4,9 +4,12 @@ import {
   AlertTriangle,
   Building2,
   CalendarCheck,
+  CalendarRange,
   FileText,
+  GraduationCap,
   ShieldCheck,
 } from "lucide-react";
+import { InvoiceFiles } from "@/components/operations/invoice-files";
 import {
   OperationsShell,
   request,
@@ -14,10 +17,6 @@ import {
   dateLabel,
 } from "@/components/operations/shell";
 type Row = Record<string, any>;
-const money = (paise: number | null) =>
-  paise == null
-    ? "—"
-    : `₹${(paise / 100).toLocaleString("en-IN", { maximumFractionDigits: 2 })}`;
 export default function ClientPortal() {
   return (
     <OperationsShell
@@ -68,6 +67,10 @@ function Portal() {
   const analytics = data?.analytics?.sites || [],
     openRisks = data?.findings?.length || 0,
     openIncidents = data?.incidents?.length || 0;
+  const roster: Row[] = data?.roster || [],
+    courses: Row[] = data?.courses || [],
+    guards: Row[] = [...new Map(((data?.guards || []) as Row[]).map((g) => [g.id, g])).values()],
+    certified = guards.filter((g) => g.certificates?.length).length;
   const onDuty = (data?.summary?.sites || []).reduce(
     (n: number, s: Row) => n + Number(s.on_duty || 0),
     0,
@@ -82,34 +85,64 @@ function Portal() {
           Refresh view
         </button>
       </div>
-      <div
-        className="ops-grid"
-        style={{ gridTemplateColumns: "repeat(4,minmax(0,1fr))" }}
-      >
+      <div className="ops-stats">
+        <Metric icon={<CalendarCheck />} value={String(onDuty)} label="People on duty now" />
+        <Metric icon={<CalendarRange />} value={String(roster.length)} label="Duties rostered today" />
         <Metric
-          icon={<CalendarCheck />}
-          value={String(onDuty)}
-          label="People on duty now"
+          icon={<GraduationCap />}
+          value={guards.length ? `${certified}/${guards.length}` : "—"}
+          label="Guards with a valid certificate"
         />
         <Metric
           icon={<AlertTriangle />}
-          value={String(openRisks)}
-          label="Open risk findings"
-          tone={openRisks ? "warn" : "good"}
-        />
-        <Metric
-          icon={<ShieldCheck />}
-          value={String(openIncidents)}
-          label="Open incidents"
-          tone={openIncidents ? "warn" : "good"}
-        />
-        <Metric
-          icon={<FileText />}
-          value={String(data?.invoices?.length || 0)}
-          label="Issued invoices"
+          value={String(openRisks + openIncidents)}
+          label="Open risks and incidents"
+          tone={openRisks + openIncidents ? "warn" : "good"}
         />
       </div>
-      <div className="ops-grid" style={{ marginTop: 24 }}>
+      <div className="portal-two">
+        <section className="ops-card">
+          <h2>
+            <CalendarRange size={20} /> Today&apos;s roster
+          </h2>
+          <ul className="portal-duties">
+            {roster.slice(0, 14).map((r: Row) => (
+              <li key={r.id}>
+                <div>
+                  <strong>{r.full_name}</strong>
+                  <br />
+                  <small>
+                    {r.site_name} · {r.post_name}
+                  </small>
+                </div>
+                <small>{r.shift_name}</small>
+              </li>
+            ))}
+          </ul>
+          {!roster.length && <p>No duties are published for today.</p>}
+          <a className="ops-button" href="/deployment">
+            Open roster &amp; deployment
+          </a>
+        </section>
+        <section className="ops-card">
+          <h2>
+            <GraduationCap size={20} /> Training academy
+          </h2>
+          <ul className="portal-duties">
+            {courses.slice(0, 8).map((c: Row) => (
+              <li key={c.id}>
+                <strong>{c.title}</strong>
+                <small>{c.duration_hours + c.field_hours} hours</small>
+              </li>
+            ))}
+          </ul>
+          {!courses.length && <p>No courses are listed yet.</p>}
+          <a className="ops-button" href="/training">
+            Open training academy
+          </a>
+        </section>
+      </div>
+      <div className="portal-two">
         <section className="ops-card">
           <h2>
             <Building2 size={20} /> Site service overview
@@ -156,7 +189,7 @@ function Portal() {
             >
               <strong>{f.title}</strong>
               <p>
-                <span className="ops-badge warn">{f.severity}</span> {f.status}{" "}
+                <span className="ops-badge warn">{f.severity}</span> {String(f.status).replaceAll("_", " ")}{" "}
                 · target {dateLabel(f.target_date)}
               </p>
               <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
@@ -195,7 +228,7 @@ function Portal() {
           </a>
         </section>
       </div>
-      <div className="ops-grid" style={{ marginTop: 24 }}>
+      <div className="portal-two">
         <section className="ops-card">
           <h2>
             <ShieldCheck size={20} /> Recent incidents
@@ -219,31 +252,11 @@ function Portal() {
         </section>
         <section className="ops-card">
           <h2>
-            <FileText size={20} /> Issued invoices
+            <FileText size={20} /> Invoices
           </h2>
-          {(data?.invoices || []).slice(0, 6).map((i: Row) => (
-            <article
-              key={i.id}
-              style={{ padding: "14px 0", borderBottom: "1px solid #D8E1EA" }}
-            >
-              <strong>{i.number}</strong>
-              <p>
-                {i.month} · {money(i.total_paise)} · balance{" "}
-                {money(i.balance_paise)}
-              </p>
-              <a
-                className="ops-button secondary"
-                href={`/api/business/invoice_pdf?tenant=${member.tenant_id}&id=${i.id}`}
-              >
-                Download invoice PDF
-              </a>
-            </article>
-          ))}
-          {!data?.invoices?.length && (
-            <p>No issued invoices in this workspace.</p>
-          )}
-          <a className="ops-button secondary" href="/business">
-            Open finance view
+          <InvoiceFiles limit={4} />
+          <a className="ops-button secondary" href="/business" style={{ marginTop: 14 }}>
+            All invoices
           </a>
         </section>
       </div>

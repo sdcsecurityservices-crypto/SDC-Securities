@@ -2,7 +2,7 @@
 // page's title, description, canonical address and preview card.
 import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
-import { BASE, HOME, company } from "./data";
+import { BASE, HOME, company, mapsUrl, services } from "./data";
 
 const SITE_NAME = "SDC Security & Facility Services";
 
@@ -57,8 +57,14 @@ export function businessSchema() {
     },
     areaServed: [
       { "@type": "City", name: "Bengaluru" },
+      { "@type": "City", name: "Kolar" },
       { "@type": "State", name: "Karnataka" },
     ],
+    hasMap: mapsUrl,
+    makesOffer: services.map((s) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: s.name, url: `${SITE_URL}${BASE}/services/${s.slug}` },
+    })),
     contactPoint: {
       "@type": "ContactPoint",
       telephone: company.phone,
@@ -70,7 +76,7 @@ export function businessSchema() {
       { "@type": "EducationalOccupationalCredential", name: `PSARA licence ${company.psara}` },
       { "@type": "EducationalOccupationalCredential", name: "ISO 9001:2015, certificate QMS24221266" },
     ],
-    knowsAbout: ["Security guard services", "Lady guards", "Facility management", "Housekeeping", "Manpower supply", "Payroll and statutory compliance"],
+    knowsAbout: ["Security guard services", "Lady security guards", "Hospital security", "Apartment security", "Industrial security", "Facility management", "Housekeeping", "Manpower supply", "Payroll and statutory compliance"],
   };
 }
 

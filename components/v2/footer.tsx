@@ -13,7 +13,7 @@ export function SiteFooter() {
     },
     {
       title: "Industries",
-      links: [...industries.map((i) => ({ label: i.name, href: `${BASE}/industries#${i.slug}` })), { label: "Women’s safety", href: `${BASE}/industries#womens-safety` }],
+      links: [...industries.map((i) => ({ label: i.name, href: `${BASE}/industries/${i.slug}` })), { label: "Lady guards", href: `${BASE}/lady-guards` }],
     },
     {
       title: "Company",

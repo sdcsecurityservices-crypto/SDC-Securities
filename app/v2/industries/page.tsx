@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/components/v2/seo";
 import { ArrowRight, Check, Moon } from "lucide-react";
-import { BASE, industries, serviceBySlug, type IndustrySlug, type PhotoKey } from "@/components/v2/data";
+import { BASE, industries, serviceBySlug } from "@/components/v2/data";
+import { industryPath, photoFor, scenario } from "@/components/v2/industry-page";
 import { SubNav } from "@/components/v2/subnav";
 import { Accent, Btn, CtaBand, Eyebrow, HeroCompact, Pic, Rule, industryIcons } from "@/components/v2/ui";
 
@@ -10,58 +11,6 @@ export const metadata: Metadata = pageMeta(
   "Security for Hospitals, Colleges & Offices in Bengaluru | SDC",
   "Security guards and facility teams for hospitals, schools and colleges, IT parks and offices, factories, warehouses and residential communities across Karnataka.",
 );
-
-// Illustrative shifts, built only from how SDC works.
-const scenario: Record<IndustrySlug, { title: string; beats: [string, string][] }> = {
-  healthcare: {
-    title: "A night shift on a maternity ward",
-    beats: [
-      ["22:00", "A trained lady guard checks in at the ward entrance with a selfie and GPS."],
-      ["23:40", "A late visitor is checked against the ward’s post orders and logged."],
-      ["06:00", "Handover. The hospital sees the night’s check-ins and rounds in its portal."],
-    ],
-  },
-  education: {
-    title: "Evening at a ladies’ hostel",
-    beats: [
-      ["18:00", "Lady guards take over the hostel gate and check in on the guard app."],
-      ["21:00", "Rounds of the blocks, each logged from the app as it happens."],
-      ["07:00", "The campus administrator reads the night’s record the next morning."],
-    ],
-  },
-  corporate: {
-    title: "Monday morning at reception",
-    beats: [
-      ["07:30", "Housekeeping has floors, washrooms and pantries ready."],
-      ["08:45", "Visitors are received, logged and given access as the post orders say."],
-      ["10:00", "The facility team sees coverage for every post in one portal."],
-    ],
-  },
-  industrial: {
-    title: "A truck at the gate after dark",
-    beats: [
-      ["20:10", "The gate guard checks the vehicle and material and records it."],
-      ["20:30", "A round of the perimeter, logged from the guard app."],
-      ["02:00", "A guard practised in live fire drills holds the next round."],
-    ],
-  },
-  residential: {
-    title: "A night shift at a gated community",
-    beats: [
-      ["19:00", "The night guard checks in at the gate. Deliveries are logged."],
-      ["23:00", "Rounds of the towers and parking, recorded from the guard app."],
-      ["07:00", "The association sees the record, not just a register."],
-    ],
-  },
-};
-
-const photoFor: Record<IndustrySlug, PhotoKey> = {
-  healthcare: "fireDemoLine",
-  education: "lineup",
-  corporate: "trainer",
-  industrial: "fireDrillTeam",
-  residential: "fireBriefing",
-};
 
 export default function IndustriesPage() {
   const sub = [...industries.map((i) => ({ id: i.slug, label: i.name })), { id: "womens-safety", label: "Women’s safety" }];
@@ -144,6 +93,11 @@ export default function IndustriesPage() {
                     </ul>
                   </div>
                 </div>
+                <p>
+                  <a className="v2-link" href={industryPath(ind.slug)}>
+                    {ind.name} security in detail <ArrowRight size={15} aria-hidden="true" />
+                  </a>
+                </p>
                 <p className="v2-mono-cap v2-mix-label">Recommended service mix</p>
                 <div className="v2-mix">
                   {ind.services.map((sl) => (
@@ -200,6 +154,9 @@ function WomensSafety() {
           </ul>
           <div className="v2-actions">
             <Btn href={`${BASE}/contact#survey`}>Plan women’s posts for your site</Btn>
+            <a className="v2-link" href={`${BASE}/lady-guards`}>
+              Lady security guards <ArrowRight size={15} aria-hidden="true" />
+            </a>
             <a className="v2-link" href={`${BASE}/services/security`}>
               Security services <ArrowRight size={15} aria-hidden="true" />
             </a>

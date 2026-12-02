@@ -279,7 +279,7 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
                 const Icon = industryIcons[ind.icon];
                 return (
                   <li key={sl}>
-                    <a href={`${BASE}/industries#${sl}`}>
+                    <a href={`${BASE}/industries/${sl}`}>
                       <Icon size={18} aria-hidden="true" />
                       {ind.name}
                       <ArrowRight size={15} aria-hidden="true" className="v2-btn-arrow" />
