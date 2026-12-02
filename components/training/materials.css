@@ -39,6 +39,11 @@
 }
 .tm-downloads .ops-button {
   justify-content: flex-start;
+  text-align: left;
+}
+/* Keep icons at full size; a long label wraps instead of squeezing its icon to 0. */
+.tm-downloads .ops-button svg {
+  flex-shrink: 0;
 }
 .tm-facts {
   list-style: none;
